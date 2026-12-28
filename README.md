@@ -4,7 +4,7 @@ Code, data and numerical results of the paper
 
 > Bojaxhi, F., Fetahi, E., Susuri, A., Misini, A., Shkurti, L., & Canhasi, E. Environmental controls of spring and summer wildfires in Kosovo using satellite records and explainable machine learning. Manuscript EEET-05884-2026-01, Ecological Engineering & Environmental Technology (in revision).
 
-Repository address: **GITHUB_REPOSITORY_URL** (to be replaced by the authors)
+Repository address: https://github.com/endritf9/wildfires_kosovo_satellite_and_xai
 
 The study asks if the reported increase of fires in Kosovo is real or comes from better mapping, and if spring and summer fires have the same environmental controls.
 
