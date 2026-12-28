@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper and this repository."
+title: "Spring and summer wildfires in Kosovo: code, data and numerical results"
+version: "1.0.0"
+date-released: "2026-12-27"
+license: MIT
+repository-code: "GITHUB_REPOSITORY_URL"
+authors:
+  - {family-names: Bojaxhi, given-names: Faruk}
+  - {family-names: Fetahi, given-names: Endrit}
+  - {family-names: Susuri, given-names: Arsim}
+  - {family-names: Misini, given-names: Arta}
+  - {family-names: Shkurti, given-names: Lamir}
+  - {family-names: Canhasi, given-names: Ercan}

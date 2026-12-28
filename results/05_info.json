@@ -1,0 +1,26 @@
+{
+ "vif": {
+  "elevation": 5.99,
+  "slope": 1.99,
+  "southness": 1.14,
+  "position": 1.45,
+  "treecover": 3.14,
+  "grass": 2.86,
+  "conifer": 1.3,
+  "precipitation": 2.5,
+  "dist_road_main": 1.72,
+  "dist_road_track": 1.12,
+  "dist_built": 1.76,
+  "dist_crop": 3.43
+ },
+ "fire_cells": {
+  "spring": 2997,
+  "summer": 2153
+ },
+ "fires": {
+  "spring": 574,
+  "summer": 443
+ },
+ "blocks": 140,
+ "repeats": 10
+}

@@ -1,0 +1,24 @@
+group,low,high,day,ndvi,p10,p90,years
+broadleaf forest,0,800,9,0.4401,0.4054,0.4813,25
+broadleaf forest,0,800,25,0.4287,0.3979,0.4503,25
+broadleaf forest,0,800,41,0.4204,0.393,0.4395,23
+broadleaf forest,0,800,57,0.4152,0.3675,0.4446,29
+broadleaf forest,0,800,73,0.4276,0.3974,0.4486,25
+broadleaf forest,0,800,89,0.4785,0.4228,0.5415,25
+broadleaf forest,0,800,105,0.5706,0.4479,0.7273,25
+broadleaf forest,0,800,121,0.7144,0.6275,0.8072,25
+broadleaf forest,0,800,137,0.8136,0.7926,0.8359,25
+broadleaf forest,0,800,153,0.8293,0.8105,0.8435,25
+broadleaf forest,0,800,169,0.8127,0.785,0.8415,25
+broadleaf forest,0,800,185,0.8037,0.7671,0.8237,25
+broadleaf forest,0,800,201,0.7988,0.7694,0.821,24
+broadleaf forest,0,800,217,0.7919,0.7522,0.8198,23
+broadleaf forest,0,800,233,0.7734,0.73,0.8081,24
+broadleaf forest,0,800,249,0.7618,0.7096,0.7953,24
+broadleaf forest,0,800,265,0.7522,0.7173,0.7818,24
+broadleaf forest,0,800,281,0.7118,0.6295,0.761,24
+broadleaf forest,0,800,297,0.6171,0.5494,0.6967,24
+broadleaf forest,0,800,313,0.5251,0.4799,0.608,24
+broadleaf forest,0,800,329,0.4889,0.4621,0.5073,25
+broadleaf forest,0,800,345,0.4731,0.4359,0.503,25
+broadleaf forest,0,800,361,0.4599,0.4156,0.492,18

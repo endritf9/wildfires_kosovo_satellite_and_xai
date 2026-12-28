@@ -1,0 +1,7 @@
+model,tested,auc_same_season,pr_auc_same_season,fires_in_top_20,auc_both_seasons,auc_other_season,auc_later_years,auc_random_split,auc_same_season_no_shared_fire,pr_auc_same_season_no_shared_fire,auc_both_seasons_no_shared_fire
+logistic regression,spring,0.719,0.3,0.45,0.711,0.665,0.686,0.746,0.717,0.298,0.709
+logistic regression,summer,0.73,0.342,0.517,0.719,0.68,0.671,0.76,0.725,0.338,0.715
+random forest,spring,0.786,0.396,0.579,0.768,0.684,0.744,0.868,0.781,0.386,0.763
+random forest,summer,0.751,0.366,0.515,0.739,0.659,0.683,0.858,0.737,0.353,0.727
+gradient boosting,spring,0.784,0.39,0.574,0.77,0.703,0.74,0.862,0.78,0.381,0.766
+gradient boosting,summer,0.746,0.357,0.508,0.734,0.645,0.668,0.857,0.73,0.346,0.721

@@ -1,0 +1,992 @@
+file,date,group,low,high,pixels
+file,date,group,low,high,pixels
+A2001001_burndate.tif,,,,,0
+A2001032_burndate.tif,,,,,0
+A2001060_burndate.tif,,,,,0
+A2001091_burndate.tif,,,,,0
+A2001121_burndate.tif,,,,,0
+A2001152_burndate.tif,,,,,0
+A2001182_burndate.tif,2001-07-06,broadleaf forest,0,800,1
+A2001213_burndate.tif,2001-08-25,broadleaf forest,0,800,1
+A2001213_burndate.tif,2001-08-20,grassland,0,800,1
+A2001244_burndate.tif,,,,,0
+A2001274_burndate.tif,,,,,0
+A2001305_burndate.tif,,,,,0
+A2001335_burndate.tif,,,,,0
+A2002001_burndate.tif,,,,,0
+A2002032_burndate.tif,,,,,0
+A2002060_burndate.tif,,,,,0
+A2002091_burndate.tif,,,,,0
+A2002121_burndate.tif,,,,,0
+A2002152_burndate.tif,,,,,0
+A2002182_burndate.tif,,,,,0
+A2002213_burndate.tif,,,,,0
+A2002244_burndate.tif,,,,,0
+A2002274_burndate.tif,,,,,0
+A2002305_burndate.tif,,,,,0
+A2002335_burndate.tif,,,,,0
+A2003001_burndate.tif,,,,,0
+A2003032_burndate.tif,,,,,0
+A2003060_burndate.tif,,,,,0
+A2003091_burndate.tif,,,,,0
+A2003121_burndate.tif,,,,,0
+A2003152_burndate.tif,,,,,0
+A2003182_burndate.tif,,,,,0
+A2003213_burndate.tif,2003-08-19,broadleaf forest,0,800,1
+A2003213_burndate.tif,2003-08-12,grassland,0,800,1
+A2003213_burndate.tif,2003-08-13,grassland,0,800,4
+A2003213_burndate.tif,2003-08-14,grassland,0,800,6
+A2003213_burndate.tif,2003-08-15,grassland,0,800,5
+A2003213_burndate.tif,2003-08-16,grassland,0,800,6
+A2003213_burndate.tif,2003-08-18,grassland,0,800,2
+A2003213_burndate.tif,2003-08-19,grassland,0,800,2
+A2003213_burndate.tif,2003-08-14,grassland,800,1400,2
+A2003213_burndate.tif,2003-08-15,grassland,800,1400,3
+A2003213_burndate.tif,2003-08-17,grassland,1400,3000,5
+A2003213_burndate.tif,2003-08-26,grassland,1400,3000,1
+A2003244_burndate.tif,2003-09-04,grassland,0,800,2
+A2003244_burndate.tif,2003-09-16,grassland,0,800,5
+A2003244_burndate.tif,2003-09-02,grassland,800,1400,4
+A2003244_burndate.tif,2003-09-04,grassland,800,1400,1
+A2003244_burndate.tif,2003-09-05,grassland,800,1400,4
+A2003244_burndate.tif,2003-09-06,grassland,800,1400,1
+A2003244_burndate.tif,2003-09-12,grassland,800,1400,1
+A2003244_burndate.tif,2003-09-16,grassland,800,1400,2
+A2003274_burndate.tif,,,,,0
+A2003305_burndate.tif,,,,,0
+A2003335_burndate.tif,,,,,0
+A2004001_burndate.tif,,,,,0
+A2004032_burndate.tif,,,,,0
+A2004061_burndate.tif,2004-03-09,broadleaf forest,800,1200,1
+A2004061_burndate.tif,2004-03-15,broadleaf forest,800,1200,1
+A2004061_burndate.tif,2004-03-12,grassland,0,800,1
+A2004092_burndate.tif,,,,,0
+A2004122_burndate.tif,,,,,0
+A2004153_burndate.tif,,,,,0
+A2004183_burndate.tif,,,,,0
+A2004214_burndate.tif,2004-08-02,grassland,0,800,1
+A2004245_burndate.tif,,,,,0
+A2004275_burndate.tif,,,,,0
+A2004306_burndate.tif,,,,,0
+A2004336_burndate.tif,,,,,0
+A2005001_burndate.tif,,,,,0
+A2005032_burndate.tif,,,,,0
+A2005060_burndate.tif,,,,,0
+A2005091_burndate.tif,,,,,0
+A2005121_burndate.tif,,,,,0
+A2005152_burndate.tif,,,,,0
+A2005182_burndate.tif,,,,,0
+A2005213_burndate.tif,,,,,0
+A2005244_burndate.tif,,,,,0
+A2005274_burndate.tif,,,,,0
+A2005305_burndate.tif,,,,,0
+A2005335_burndate.tif,,,,,0
+A2006001_burndate.tif,,,,,0
+A2006032_burndate.tif,,,,,0
+A2006060_burndate.tif,2006-03-21,broadleaf forest,800,1200,9
+A2006060_burndate.tif,2006-03-22,broadleaf forest,800,1200,5
+A2006060_burndate.tif,2006-03-23,broadleaf forest,800,1200,2
+A2006060_burndate.tif,2006-03-25,broadleaf forest,800,1200,3
+A2006060_burndate.tif,2006-03-21,grassland,800,1400,1
+A2006091_burndate.tif,,,,,0
+A2006121_burndate.tif,,,,,0
+A2006152_burndate.tif,,,,,0
+A2006182_burndate.tif,,,,,0
+A2006213_burndate.tif,,,,,0
+A2006244_burndate.tif,,,,,0
+A2006274_burndate.tif,,,,,0
+A2006305_burndate.tif,,,,,0
+A2006335_burndate.tif,,,,,0
+A2007001_burndate.tif,,,,,0
+A2007032_burndate.tif,,,,,0
+A2007060_burndate.tif,,,,,0
+A2007091_burndate.tif,,,,,0
+A2007121_burndate.tif,,,,,0
+A2007152_burndate.tif,,,,,0
+A2007182_burndate.tif,2007-07-08,broadleaf forest,0,800,1
+A2007182_burndate.tif,2007-07-18,broadleaf forest,0,800,3
+A2007182_burndate.tif,2007-07-19,broadleaf forest,0,800,13
+A2007182_burndate.tif,2007-07-20,broadleaf forest,0,800,3
+A2007182_burndate.tif,2007-07-21,broadleaf forest,0,800,2
+A2007182_burndate.tif,2007-07-23,broadleaf forest,0,800,2
+A2007182_burndate.tif,2007-07-24,broadleaf forest,0,800,18
+A2007182_burndate.tif,2007-07-25,broadleaf forest,0,800,8
+A2007182_burndate.tif,2007-07-26,broadleaf forest,0,800,12
+A2007182_burndate.tif,2007-07-27,broadleaf forest,0,800,1
+A2007182_burndate.tif,2007-07-28,broadleaf forest,0,800,7
+A2007182_burndate.tif,2007-07-29,broadleaf forest,0,800,2
+A2007182_burndate.tif,2007-07-30,broadleaf forest,0,800,3
+A2007182_burndate.tif,2007-07-31,broadleaf forest,0,800,5
+A2007182_burndate.tif,2007-07-19,broadleaf forest,800,1200,1
+A2007182_burndate.tif,2007-07-20,broadleaf forest,800,1200,3
+A2007182_burndate.tif,2007-07-21,broadleaf forest,800,1200,2
+A2007182_burndate.tif,2007-07-24,broadleaf forest,800,1200,6
+A2007182_burndate.tif,2007-07-25,broadleaf forest,800,1200,8
+A2007182_burndate.tif,2007-07-26,broadleaf forest,800,1200,5
+A2007182_burndate.tif,2007-07-27,broadleaf forest,800,1200,2
+A2007182_burndate.tif,2007-07-28,broadleaf forest,800,1200,3
+A2007182_burndate.tif,2007-07-31,broadleaf forest,800,1200,5
+A2007182_burndate.tif,2007-07-17,broadleaf forest,1200,3000,1
+A2007182_burndate.tif,2007-07-18,broadleaf forest,1200,3000,1
+A2007182_burndate.tif,2007-07-23,broadleaf forest,1200,3000,1
+A2007182_burndate.tif,2007-07-24,broadleaf forest,1200,3000,2
+A2007182_burndate.tif,2007-07-25,broadleaf forest,1200,3000,3
+A2007182_burndate.tif,2007-07-26,broadleaf forest,1200,3000,2
+A2007182_burndate.tif,2007-07-18,conifer and mixed forest,0,3000,1
+A2007182_burndate.tif,2007-07-24,conifer and mixed forest,0,3000,3
+A2007182_burndate.tif,2007-07-27,conifer and mixed forest,0,3000,1
+A2007182_burndate.tif,2007-07-28,conifer and mixed forest,0,3000,1
+A2007182_burndate.tif,2007-07-31,conifer and mixed forest,0,3000,2
+A2007182_burndate.tif,2007-07-16,grassland,0,800,1
+A2007182_burndate.tif,2007-07-19,grassland,0,800,3
+A2007182_burndate.tif,2007-07-20,grassland,0,800,1
+A2007182_burndate.tif,2007-07-24,grassland,0,800,24
+A2007182_burndate.tif,2007-07-25,grassland,0,800,31
+A2007182_burndate.tif,2007-07-26,grassland,0,800,9
+A2007182_burndate.tif,2007-07-27,grassland,0,800,26
+A2007182_burndate.tif,2007-07-28,grassland,0,800,30
+A2007182_burndate.tif,2007-07-29,grassland,0,800,23
+A2007182_burndate.tif,2007-07-30,grassland,0,800,23
+A2007182_burndate.tif,2007-07-31,grassland,0,800,24
+A2007182_burndate.tif,2007-07-17,grassland,800,1400,1
+A2007182_burndate.tif,2007-07-19,grassland,800,1400,2
+A2007182_burndate.tif,2007-07-20,grassland,800,1400,1
+A2007182_burndate.tif,2007-07-23,grassland,800,1400,1
+A2007182_burndate.tif,2007-07-24,grassland,800,1400,9
+A2007182_burndate.tif,2007-07-25,grassland,800,1400,22
+A2007182_burndate.tif,2007-07-26,grassland,800,1400,12
+A2007182_burndate.tif,2007-07-27,grassland,800,1400,13
+A2007182_burndate.tif,2007-07-28,grassland,800,1400,35
+A2007182_burndate.tif,2007-07-29,grassland,800,1400,19
+A2007182_burndate.tif,2007-07-30,grassland,800,1400,11
+A2007182_burndate.tif,2007-07-31,grassland,800,1400,13
+A2007182_burndate.tif,2007-07-12,grassland,1400,3000,2
+A2007182_burndate.tif,2007-07-16,grassland,1400,3000,3
+A2007182_burndate.tif,2007-07-17,grassland,1400,3000,8
+A2007182_burndate.tif,2007-07-18,grassland,1400,3000,14
+A2007182_burndate.tif,2007-07-19,grassland,1400,3000,3
+A2007182_burndate.tif,2007-07-23,grassland,1400,3000,13
+A2007182_burndate.tif,2007-07-24,grassland,1400,3000,27
+A2007182_burndate.tif,2007-07-25,grassland,1400,3000,12
+A2007182_burndate.tif,2007-07-26,grassland,1400,3000,9
+A2007182_burndate.tif,2007-07-27,grassland,1400,3000,14
+A2007182_burndate.tif,2007-07-28,grassland,1400,3000,3
+A2007182_burndate.tif,2007-07-30,grassland,1400,3000,2
+A2007182_burndate.tif,2007-07-31,grassland,1400,3000,3
+A2007213_burndate.tif,2007-08-01,broadleaf forest,0,800,3
+A2007213_burndate.tif,2007-08-02,broadleaf forest,0,800,1
+A2007213_burndate.tif,2007-08-03,broadleaf forest,0,800,2
+A2007213_burndate.tif,2007-08-09,broadleaf forest,0,800,2
+A2007213_burndate.tif,2007-08-19,broadleaf forest,0,800,1
+A2007213_burndate.tif,2007-08-20,broadleaf forest,0,800,1
+A2007213_burndate.tif,2007-08-21,broadleaf forest,0,800,1
+A2007213_burndate.tif,2007-08-22,broadleaf forest,0,800,7
+A2007213_burndate.tif,2007-08-24,broadleaf forest,0,800,4
+A2007213_burndate.tif,2007-08-29,broadleaf forest,0,800,2
+A2007213_burndate.tif,2007-08-30,broadleaf forest,0,800,5
+A2007213_burndate.tif,2007-08-31,broadleaf forest,0,800,2
+A2007213_burndate.tif,2007-08-01,broadleaf forest,800,1200,2
+A2007213_burndate.tif,2007-08-05,broadleaf forest,800,1200,2
+A2007213_burndate.tif,2007-08-09,broadleaf forest,800,1200,2
+A2007213_burndate.tif,2007-08-24,broadleaf forest,800,1200,1
+A2007213_burndate.tif,2007-08-25,broadleaf forest,800,1200,2
+A2007213_burndate.tif,2007-08-26,broadleaf forest,800,1200,1
+A2007213_burndate.tif,2007-08-27,broadleaf forest,800,1200,1
+A2007213_burndate.tif,2007-08-28,broadleaf forest,800,1200,9
+A2007213_burndate.tif,2007-08-29,broadleaf forest,800,1200,2
+A2007213_burndate.tif,2007-08-30,broadleaf forest,800,1200,5
+A2007213_burndate.tif,2007-08-31,broadleaf forest,800,1200,1
+A2007213_burndate.tif,2007-08-05,broadleaf forest,1200,3000,1
+A2007213_burndate.tif,2007-08-10,broadleaf forest,1200,3000,1
+A2007213_burndate.tif,2007-08-26,broadleaf forest,1200,3000,1
+A2007213_burndate.tif,2007-08-29,broadleaf forest,1200,3000,1
+A2007213_burndate.tif,2007-08-12,conifer and mixed forest,0,3000,1
+A2007213_burndate.tif,2007-08-01,grassland,0,800,8
+A2007213_burndate.tif,2007-08-02,grassland,0,800,2
+A2007213_burndate.tif,2007-08-03,grassland,0,800,3
+A2007213_burndate.tif,2007-08-05,grassland,0,800,1
+A2007213_burndate.tif,2007-08-09,grassland,0,800,1
+A2007213_burndate.tif,2007-08-15,grassland,0,800,6
+A2007213_burndate.tif,2007-08-21,grassland,0,800,1
+A2007213_burndate.tif,2007-08-22,grassland,0,800,2
+A2007213_burndate.tif,2007-08-23,grassland,0,800,2
+A2007213_burndate.tif,2007-08-25,grassland,0,800,1
+A2007213_burndate.tif,2007-08-31,grassland,0,800,2
+A2007213_burndate.tif,2007-08-01,grassland,800,1400,13
+A2007213_burndate.tif,2007-08-03,grassland,800,1400,7
+A2007213_burndate.tif,2007-08-05,grassland,800,1400,14
+A2007213_burndate.tif,2007-08-09,grassland,800,1400,1
+A2007213_burndate.tif,2007-08-10,grassland,800,1400,2
+A2007213_burndate.tif,2007-08-29,grassland,800,1400,1
+A2007213_burndate.tif,2007-08-30,grassland,800,1400,2
+A2007213_burndate.tif,2007-08-05,grassland,1400,3000,6
+A2007213_burndate.tif,2007-08-09,grassland,1400,3000,1
+A2007213_burndate.tif,2007-08-10,grassland,1400,3000,1
+A2007213_burndate.tif,2007-08-11,grassland,1400,3000,2
+A2007213_burndate.tif,2007-08-26,grassland,1400,3000,4
+A2007213_burndate.tif,2007-08-30,grassland,1400,3000,5
+A2007213_burndate.tif,2007-08-31,grassland,1400,3000,11
+A2007244_burndate.tif,2007-09-01,broadleaf forest,0,800,3
+A2007244_burndate.tif,2007-09-02,broadleaf forest,0,800,3
+A2007244_burndate.tif,2007-09-05,broadleaf forest,0,800,1
+A2007244_burndate.tif,2007-09-08,broadleaf forest,0,800,1
+A2007244_burndate.tif,2007-09-11,broadleaf forest,0,800,1
+A2007244_burndate.tif,2007-09-02,broadleaf forest,800,1200,3
+A2007244_burndate.tif,2007-09-03,broadleaf forest,800,1200,2
+A2007244_burndate.tif,2007-09-05,broadleaf forest,800,1200,2
+A2007244_burndate.tif,2007-09-08,broadleaf forest,800,1200,2
+A2007244_burndate.tif,2007-09-01,grassland,0,800,10
+A2007244_burndate.tif,2007-09-02,grassland,0,800,4
+A2007244_burndate.tif,2007-09-04,grassland,0,800,1
+A2007244_burndate.tif,2007-09-02,grassland,800,1400,7
+A2007244_burndate.tif,2007-09-03,grassland,800,1400,1
+A2007244_burndate.tif,2007-09-12,grassland,800,1400,1
+A2007244_burndate.tif,2007-09-01,grassland,1400,3000,3
+A2007244_burndate.tif,2007-09-02,grassland,1400,3000,4
+A2007244_burndate.tif,2007-09-11,grassland,1400,3000,2
+A2007274_burndate.tif,,,,,0
+A2007305_burndate.tif,,,,,0
+A2007335_burndate.tif,,,,,0
+A2008001_burndate.tif,,,,,0
+A2008032_burndate.tif,,,,,0
+A2008061_burndate.tif,,,,,0
+A2008092_burndate.tif,,,,,0
+A2008122_burndate.tif,,,,,0
+A2008153_burndate.tif,,,,,0
+A2008183_burndate.tif,,,,,0
+A2008214_burndate.tif,2008-08-24,grassland,0,800,2
+A2008245_burndate.tif,,,,,0
+A2008275_burndate.tif,,,,,0
+A2008306_burndate.tif,,,,,0
+A2008336_burndate.tif,,,,,0
+A2009001_burndate.tif,,,,,0
+A2009032_burndate.tif,,,,,0
+A2009060_burndate.tif,,,,,0
+A2009091_burndate.tif,2009-04-02,broadleaf forest,800,1200,6
+A2009091_burndate.tif,2009-04-03,broadleaf forest,800,1200,3
+A2009091_burndate.tif,2009-04-04,broadleaf forest,800,1200,1
+A2009121_burndate.tif,,,,,0
+A2009152_burndate.tif,,,,,0
+A2009182_burndate.tif,,,,,0
+A2009213_burndate.tif,,,,,0
+A2009244_burndate.tif,,,,,0
+A2009274_burndate.tif,,,,,0
+A2009305_burndate.tif,2009-11-08,grassland,1400,3000,1
+A2009305_burndate.tif,2009-11-16,grassland,1400,3000,1
+A2009305_burndate.tif,2009-11-17,grassland,1400,3000,1
+A2009305_burndate.tif,2009-11-18,grassland,1400,3000,4
+A2009305_burndate.tif,2009-11-19,grassland,1400,3000,1
+A2009305_burndate.tif,2009-11-20,grassland,1400,3000,9
+A2009305_burndate.tif,2009-11-21,grassland,1400,3000,5
+A2009305_burndate.tif,2009-11-22,grassland,1400,3000,1
+A2009335_burndate.tif,,,,,0
+A2010001_burndate.tif,,,,,0
+A2010032_burndate.tif,,,,,0
+A2010060_burndate.tif,2010-03-16,broadleaf forest,800,1200,1
+A2010060_burndate.tif,2010-03-17,broadleaf forest,800,1200,3
+A2010060_burndate.tif,2010-03-19,broadleaf forest,800,1200,6
+A2010060_burndate.tif,2010-03-20,broadleaf forest,800,1200,2
+A2010060_burndate.tif,2010-03-23,broadleaf forest,800,1200,10
+A2010060_burndate.tif,2010-03-26,broadleaf forest,800,1200,1
+A2010060_burndate.tif,2010-03-23,broadleaf forest,1200,3000,2
+A2010060_burndate.tif,2010-03-28,broadleaf forest,1200,3000,1
+A2010060_burndate.tif,2010-03-09,grassland,800,1400,1
+A2010060_burndate.tif,2010-03-11,grassland,800,1400,1
+A2010060_burndate.tif,2010-03-12,grassland,800,1400,1
+A2010060_burndate.tif,2010-03-19,grassland,800,1400,6
+A2010060_burndate.tif,2010-03-20,grassland,800,1400,1
+A2010060_burndate.tif,2010-03-23,grassland,800,1400,2
+A2010091_burndate.tif,,,,,0
+A2010121_burndate.tif,,,,,0
+A2010152_burndate.tif,,,,,0
+A2010182_burndate.tif,,,,,0
+A2010213_burndate.tif,,,,,0
+A2010244_burndate.tif,,,,,0
+A2010274_burndate.tif,,,,,0
+A2010305_burndate.tif,,,,,0
+A2010335_burndate.tif,,,,,0
+A2011001_burndate.tif,,,,,0
+A2011032_burndate.tif,2011-02-06,broadleaf forest,1200,3000,1
+A2011032_burndate.tif,2011-02-08,grassland,800,1400,1
+A2011060_burndate.tif,,,,,0
+A2011091_burndate.tif,,,,,0
+A2011121_burndate.tif,,,,,0
+A2011152_burndate.tif,,,,,0
+A2011182_burndate.tif,,,,,0
+A2011213_burndate.tif,2011-08-06,broadleaf forest,0,800,1
+A2011213_burndate.tif,2011-08-07,broadleaf forest,0,800,1
+A2011213_burndate.tif,2011-08-22,broadleaf forest,0,800,3
+A2011213_burndate.tif,2011-08-23,broadleaf forest,0,800,1
+A2011213_burndate.tif,2011-08-24,broadleaf forest,0,800,8
+A2011213_burndate.tif,2011-08-25,broadleaf forest,0,800,5
+A2011213_burndate.tif,2011-08-26,broadleaf forest,0,800,22
+A2011213_burndate.tif,2011-08-27,broadleaf forest,0,800,1
+A2011213_burndate.tif,2011-08-29,broadleaf forest,0,800,1
+A2011213_burndate.tif,2011-08-20,broadleaf forest,800,1200,1
+A2011213_burndate.tif,2011-08-26,broadleaf forest,800,1200,3
+A2011213_burndate.tif,2011-08-28,broadleaf forest,800,1200,1
+A2011213_burndate.tif,2011-08-18,broadleaf forest,1200,3000,1
+A2011213_burndate.tif,2011-08-10,grassland,0,800,1
+A2011213_burndate.tif,2011-08-21,grassland,0,800,1
+A2011213_burndate.tif,2011-08-24,grassland,0,800,2
+A2011213_burndate.tif,2011-08-25,grassland,0,800,1
+A2011213_burndate.tif,2011-08-26,grassland,0,800,2
+A2011213_burndate.tif,2011-08-27,grassland,0,800,1
+A2011213_burndate.tif,2011-08-25,grassland,800,1400,1
+A2011213_burndate.tif,2011-08-31,grassland,800,1400,1
+A2011244_burndate.tif,2011-09-18,broadleaf forest,0,800,1
+A2011244_burndate.tif,2011-09-01,broadleaf forest,800,1200,3
+A2011244_burndate.tif,2011-09-04,broadleaf forest,800,1200,2
+A2011244_burndate.tif,2011-09-12,broadleaf forest,800,1200,1
+A2011244_burndate.tif,2011-09-14,broadleaf forest,800,1200,1
+A2011244_burndate.tif,2011-09-16,broadleaf forest,800,1200,2
+A2011244_burndate.tif,2011-09-20,broadleaf forest,1200,3000,1
+A2011244_burndate.tif,2011-09-24,broadleaf forest,1200,3000,1
+A2011244_burndate.tif,2011-09-01,grassland,800,1400,1
+A2011244_burndate.tif,2011-09-15,grassland,800,1400,1
+A2011244_burndate.tif,2011-09-17,grassland,800,1400,4
+A2011244_burndate.tif,2011-09-20,grassland,800,1400,6
+A2011244_burndate.tif,2011-09-21,grassland,800,1400,1
+A2011244_burndate.tif,2011-09-16,grassland,1400,3000,2
+A2011244_burndate.tif,2011-09-18,grassland,1400,3000,4
+A2011244_burndate.tif,2011-09-20,grassland,1400,3000,3
+A2011244_burndate.tif,2011-09-21,grassland,1400,3000,4
+A2011244_burndate.tif,2011-09-24,grassland,1400,3000,2
+A2011274_burndate.tif,2011-10-03,grassland,1400,3000,1
+A2011274_burndate.tif,2011-10-17,grassland,1400,3000,1
+A2011274_burndate.tif,2011-10-19,grassland,1400,3000,1
+A2011274_burndate.tif,2011-10-20,grassland,1400,3000,4
+A2011274_burndate.tif,2011-10-21,grassland,1400,3000,3
+A2011274_burndate.tif,2011-10-22,grassland,1400,3000,2
+A2011274_burndate.tif,2011-10-23,grassland,1400,3000,4
+A2011274_burndate.tif,2011-10-24,grassland,1400,3000,2
+A2011274_burndate.tif,2011-10-25,grassland,1400,3000,1
+A2011274_burndate.tif,2011-10-27,grassland,1400,3000,3
+A2011274_burndate.tif,2011-10-29,grassland,1400,3000,1
+A2011274_burndate.tif,2011-10-30,grassland,1400,3000,2
+A2011274_burndate.tif,2011-10-31,grassland,1400,3000,11
+A2011305_burndate.tif,2011-11-05,broadleaf forest,1200,3000,2
+A2011305_burndate.tif,2011-11-06,broadleaf forest,1200,3000,1
+A2011305_burndate.tif,2011-11-10,broadleaf forest,1200,3000,1
+A2011305_burndate.tif,2011-11-11,broadleaf forest,1200,3000,2
+A2011305_burndate.tif,2011-11-15,broadleaf forest,1200,3000,1
+A2011305_burndate.tif,2011-11-17,broadleaf forest,1200,3000,1
+A2011305_burndate.tif,2011-11-18,broadleaf forest,1200,3000,1
+A2011305_burndate.tif,2011-11-19,broadleaf forest,1200,3000,3
+A2011305_burndate.tif,2011-11-23,broadleaf forest,1200,3000,3
+A2011305_burndate.tif,2011-11-05,grassland,800,1400,1
+A2011305_burndate.tif,2011-11-07,grassland,800,1400,1
+A2011305_burndate.tif,2011-11-08,grassland,800,1400,1
+A2011305_burndate.tif,2011-11-01,grassland,1400,3000,15
+A2011305_burndate.tif,2011-11-02,grassland,1400,3000,2
+A2011305_burndate.tif,2011-11-03,grassland,1400,3000,11
+A2011305_burndate.tif,2011-11-04,grassland,1400,3000,18
+A2011305_burndate.tif,2011-11-05,grassland,1400,3000,36
+A2011305_burndate.tif,2011-11-06,grassland,1400,3000,28
+A2011305_burndate.tif,2011-11-07,grassland,1400,3000,59
+A2011305_burndate.tif,2011-11-08,grassland,1400,3000,4
+A2011305_burndate.tif,2011-11-10,grassland,1400,3000,1
+A2011305_burndate.tif,2011-11-11,grassland,1400,3000,2
+A2011305_burndate.tif,2011-11-12,grassland,1400,3000,2
+A2011305_burndate.tif,2011-11-13,grassland,1400,3000,2
+A2011305_burndate.tif,2011-11-14,grassland,1400,3000,2
+A2011305_burndate.tif,2011-11-15,grassland,1400,3000,2
+A2011305_burndate.tif,2011-11-16,grassland,1400,3000,3
+A2011305_burndate.tif,2011-11-20,grassland,1400,3000,6
+A2011305_burndate.tif,2011-11-21,grassland,1400,3000,2
+A2011305_burndate.tif,2011-11-22,grassland,1400,3000,6
+A2011305_burndate.tif,2011-11-23,grassland,1400,3000,29
+A2011305_burndate.tif,2011-11-24,grassland,1400,3000,1
+A2011305_burndate.tif,2011-11-26,grassland,1400,3000,9
+A2011335_burndate.tif,,,,,0
+A2012001_burndate.tif,,,,,0
+A2012032_burndate.tif,,,,,0
+A2012061_burndate.tif,,,,,0
+A2012092_burndate.tif,,,,,0
+A2012122_burndate.tif,,,,,0
+A2012153_burndate.tif,,,,,0
+A2012183_burndate.tif,2012-07-09,broadleaf forest,0,800,1
+A2012183_burndate.tif,2012-07-11,broadleaf forest,0,800,2
+A2012183_burndate.tif,2012-07-12,broadleaf forest,0,800,6
+A2012183_burndate.tif,2012-07-15,broadleaf forest,0,800,3
+A2012183_burndate.tif,2012-07-16,broadleaf forest,0,800,4
+A2012183_burndate.tif,2012-07-07,broadleaf forest,800,1200,1
+A2012183_burndate.tif,2012-07-09,broadleaf forest,800,1200,1
+A2012183_burndate.tif,2012-07-10,broadleaf forest,800,1200,2
+A2012183_burndate.tif,2012-07-12,broadleaf forest,800,1200,1
+A2012183_burndate.tif,2012-07-21,broadleaf forest,800,1200,3
+A2012183_burndate.tif,2012-07-22,broadleaf forest,800,1200,3
+A2012183_burndate.tif,2012-07-25,broadleaf forest,800,1200,3
+A2012183_burndate.tif,2012-07-21,broadleaf forest,1200,3000,1
+A2012183_burndate.tif,2012-07-22,broadleaf forest,1200,3000,1
+A2012183_burndate.tif,2012-07-12,conifer and mixed forest,0,3000,1
+A2012183_burndate.tif,2012-07-09,grassland,0,800,4
+A2012183_burndate.tif,2012-07-10,grassland,0,800,2
+A2012183_burndate.tif,2012-07-11,grassland,0,800,5
+A2012183_burndate.tif,2012-07-12,grassland,0,800,15
+A2012183_burndate.tif,2012-07-14,grassland,0,800,3
+A2012183_burndate.tif,2012-07-15,grassland,0,800,1
+A2012183_burndate.tif,2012-07-16,grassland,0,800,6
+A2012183_burndate.tif,2012-07-10,grassland,800,1400,4
+A2012183_burndate.tif,2012-07-11,grassland,800,1400,1
+A2012183_burndate.tif,2012-07-12,grassland,800,1400,5
+A2012183_burndate.tif,2012-07-19,grassland,800,1400,1
+A2012183_burndate.tif,2012-07-21,grassland,800,1400,2
+A2012183_burndate.tif,2012-07-22,grassland,800,1400,2
+A2012183_burndate.tif,2012-07-30,grassland,1400,3000,1
+A2012214_burndate.tif,2012-08-03,broadleaf forest,0,800,1
+A2012214_burndate.tif,2012-08-05,broadleaf forest,0,800,2
+A2012214_burndate.tif,2012-08-06,broadleaf forest,0,800,3
+A2012214_burndate.tif,2012-08-07,broadleaf forest,0,800,2
+A2012214_burndate.tif,2012-08-08,broadleaf forest,0,800,6
+A2012214_burndate.tif,2012-08-10,broadleaf forest,0,800,1
+A2012214_burndate.tif,2012-08-11,broadleaf forest,0,800,1
+A2012214_burndate.tif,2012-08-15,broadleaf forest,0,800,1
+A2012214_burndate.tif,2012-08-17,broadleaf forest,0,800,1
+A2012214_burndate.tif,2012-08-18,broadleaf forest,0,800,1
+A2012214_burndate.tif,2012-08-19,broadleaf forest,0,800,5
+A2012214_burndate.tif,2012-08-20,broadleaf forest,0,800,2
+A2012214_burndate.tif,2012-08-21,broadleaf forest,0,800,5
+A2012214_burndate.tif,2012-08-24,broadleaf forest,0,800,3
+A2012214_burndate.tif,2012-08-26,broadleaf forest,0,800,1
+A2012214_burndate.tif,2012-08-27,broadleaf forest,0,800,17
+A2012214_burndate.tif,2012-08-28,broadleaf forest,0,800,4
+A2012214_burndate.tif,2012-08-29,broadleaf forest,0,800,9
+A2012214_burndate.tif,2012-08-30,broadleaf forest,0,800,4
+A2012214_burndate.tif,2012-08-31,broadleaf forest,0,800,6
+A2012214_burndate.tif,2012-08-06,broadleaf forest,800,1200,2
+A2012214_burndate.tif,2012-08-07,broadleaf forest,800,1200,1
+A2012214_burndate.tif,2012-08-08,broadleaf forest,800,1200,1
+A2012214_burndate.tif,2012-08-19,broadleaf forest,800,1200,2
+A2012214_burndate.tif,2012-08-21,broadleaf forest,800,1200,2
+A2012214_burndate.tif,2012-08-22,broadleaf forest,800,1200,1
+A2012214_burndate.tif,2012-08-24,broadleaf forest,800,1200,2
+A2012214_burndate.tif,2012-08-26,broadleaf forest,800,1200,1
+A2012214_burndate.tif,2012-08-27,broadleaf forest,800,1200,1
+A2012214_burndate.tif,2012-08-29,broadleaf forest,800,1200,3
+A2012214_burndate.tif,2012-08-30,broadleaf forest,800,1200,1
+A2012214_burndate.tif,2012-08-31,broadleaf forest,800,1200,8
+A2012214_burndate.tif,2012-08-20,broadleaf forest,1200,3000,1
+A2012214_burndate.tif,2012-08-21,broadleaf forest,1200,3000,1
+A2012214_burndate.tif,2012-08-22,broadleaf forest,1200,3000,2
+A2012214_burndate.tif,2012-08-23,broadleaf forest,1200,3000,1
+A2012214_burndate.tif,2012-08-24,broadleaf forest,1200,3000,1
+A2012214_burndate.tif,2012-08-26,broadleaf forest,1200,3000,3
+A2012214_burndate.tif,2012-08-27,broadleaf forest,1200,3000,2
+A2012214_burndate.tif,2012-08-28,broadleaf forest,1200,3000,1
+A2012214_burndate.tif,2012-08-29,broadleaf forest,1200,3000,1
+A2012214_burndate.tif,2012-08-30,broadleaf forest,1200,3000,1
+A2012214_burndate.tif,2012-08-31,broadleaf forest,1200,3000,2
+A2012214_burndate.tif,2012-08-02,grassland,0,800,1
+A2012214_burndate.tif,2012-08-05,grassland,0,800,1
+A2012214_burndate.tif,2012-08-07,grassland,0,800,2
+A2012214_burndate.tif,2012-08-08,grassland,0,800,4
+A2012214_burndate.tif,2012-08-10,grassland,0,800,3
+A2012214_burndate.tif,2012-08-11,grassland,0,800,1
+A2012214_burndate.tif,2012-08-17,grassland,0,800,1
+A2012214_burndate.tif,2012-08-18,grassland,0,800,1
+A2012214_burndate.tif,2012-08-19,grassland,0,800,2
+A2012214_burndate.tif,2012-08-21,grassland,0,800,1
+A2012214_burndate.tif,2012-08-24,grassland,0,800,1
+A2012214_burndate.tif,2012-08-27,grassland,0,800,10
+A2012214_burndate.tif,2012-08-29,grassland,0,800,2
+A2012214_burndate.tif,2012-08-07,grassland,800,1400,1
+A2012214_burndate.tif,2012-08-20,grassland,800,1400,1
+A2012214_burndate.tif,2012-08-21,grassland,800,1400,4
+A2012214_burndate.tif,2012-08-27,grassland,800,1400,1
+A2012214_burndate.tif,2012-08-29,grassland,800,1400,1
+A2012214_burndate.tif,2012-08-30,grassland,800,1400,1
+A2012214_burndate.tif,2012-08-31,grassland,800,1400,2
+A2012214_burndate.tif,2012-08-19,grassland,1400,3000,1
+A2012214_burndate.tif,2012-08-22,grassland,1400,3000,4
+A2012214_burndate.tif,2012-08-23,grassland,1400,3000,2
+A2012214_burndate.tif,2012-08-24,grassland,1400,3000,9
+A2012214_burndate.tif,2012-08-25,grassland,1400,3000,2
+A2012214_burndate.tif,2012-08-26,grassland,1400,3000,9
+A2012214_burndate.tif,2012-08-27,grassland,1400,3000,3
+A2012214_burndate.tif,2012-08-28,grassland,1400,3000,2
+A2012214_burndate.tif,2012-08-29,grassland,1400,3000,3
+A2012214_burndate.tif,2012-08-30,grassland,1400,3000,4
+A2012214_burndate.tif,2012-08-31,grassland,1400,3000,4
+A2012245_burndate.tif,2012-09-01,broadleaf forest,0,800,9
+A2012245_burndate.tif,2012-09-02,broadleaf forest,0,800,7
+A2012245_burndate.tif,2012-09-03,broadleaf forest,0,800,4
+A2012245_burndate.tif,2012-09-04,broadleaf forest,0,800,11
+A2012245_burndate.tif,2012-09-05,broadleaf forest,0,800,2
+A2012245_burndate.tif,2012-09-06,broadleaf forest,0,800,1
+A2012245_burndate.tif,2012-09-07,broadleaf forest,0,800,1
+A2012245_burndate.tif,2012-09-09,broadleaf forest,0,800,1
+A2012245_burndate.tif,2012-09-01,broadleaf forest,800,1200,2
+A2012245_burndate.tif,2012-09-02,broadleaf forest,800,1200,4
+A2012245_burndate.tif,2012-09-03,broadleaf forest,800,1200,6
+A2012245_burndate.tif,2012-09-04,broadleaf forest,800,1200,5
+A2012245_burndate.tif,2012-09-05,broadleaf forest,800,1200,2
+A2012245_burndate.tif,2012-09-06,broadleaf forest,800,1200,1
+A2012245_burndate.tif,2012-09-07,broadleaf forest,800,1200,4
+A2012245_burndate.tif,2012-09-09,broadleaf forest,800,1200,1
+A2012245_burndate.tif,2012-09-13,broadleaf forest,800,1200,1
+A2012245_burndate.tif,2012-09-02,broadleaf forest,1200,3000,1
+A2012245_burndate.tif,2012-09-05,broadleaf forest,1200,3000,2
+A2012245_burndate.tif,2012-09-11,broadleaf forest,1200,3000,1
+A2012245_burndate.tif,2012-09-02,grassland,0,800,2
+A2012245_burndate.tif,2012-09-03,grassland,0,800,2
+A2012245_burndate.tif,2012-09-04,grassland,0,800,3
+A2012245_burndate.tif,2012-09-05,grassland,0,800,2
+A2012245_burndate.tif,2012-09-06,grassland,0,800,3
+A2012245_burndate.tif,2012-09-07,grassland,0,800,1
+A2012245_burndate.tif,2012-09-08,grassland,0,800,1
+A2012245_burndate.tif,2012-09-01,grassland,800,1400,1
+A2012245_burndate.tif,2012-09-03,grassland,800,1400,1
+A2012245_burndate.tif,2012-09-06,grassland,800,1400,1
+A2012245_burndate.tif,2012-09-08,grassland,800,1400,1
+A2012245_burndate.tif,2012-09-09,grassland,800,1400,1
+A2012245_burndate.tif,2012-09-11,grassland,800,1400,1
+A2012245_burndate.tif,2012-09-01,grassland,1400,3000,3
+A2012245_burndate.tif,2012-09-02,grassland,1400,3000,4
+A2012245_burndate.tif,2012-09-04,grassland,1400,3000,1
+A2012245_burndate.tif,2012-09-05,grassland,1400,3000,6
+A2012245_burndate.tif,2012-09-06,grassland,1400,3000,1
+A2012245_burndate.tif,2012-09-07,grassland,1400,3000,1
+A2012245_burndate.tif,2012-09-08,grassland,1400,3000,1
+A2012245_burndate.tif,2012-09-09,grassland,1400,3000,6
+A2012275_burndate.tif,2012-10-11,grassland,0,800,1
+A2012275_burndate.tif,2012-10-09,grassland,1400,3000,1
+A2012275_burndate.tif,2012-10-10,grassland,1400,3000,1
+A2012275_burndate.tif,2012-10-13,grassland,1400,3000,9
+A2012275_burndate.tif,2012-10-18,grassland,1400,3000,3
+A2012306_burndate.tif,,,,,0
+A2012336_burndate.tif,,,,,0
+A2013001_burndate.tif,,,,,0
+A2013032_burndate.tif,,,,,0
+A2013060_burndate.tif,,,,,0
+A2013091_burndate.tif,,,,,0
+A2013121_burndate.tif,,,,,0
+A2013152_burndate.tif,,,,,0
+A2013182_burndate.tif,,,,,0
+A2013213_burndate.tif,,,,,0
+A2013244_burndate.tif,,,,,0
+A2013274_burndate.tif,,,,,0
+A2013305_burndate.tif,,,,,0
+A2013335_burndate.tif,,,,,0
+A2014001_burndate.tif,,,,,0
+A2014032_burndate.tif,,,,,0
+A2014060_burndate.tif,,,,,0
+A2014091_burndate.tif,,,,,0
+A2014121_burndate.tif,,,,,0
+A2014152_burndate.tif,,,,,0
+A2014182_burndate.tif,,,,,0
+A2014213_burndate.tif,,,,,0
+A2014244_burndate.tif,,,,,0
+A2014274_burndate.tif,,,,,0
+A2014305_burndate.tif,,,,,0
+A2014335_burndate.tif,,,,,0
+A2015001_burndate.tif,,,,,0
+A2015032_burndate.tif,,,,,0
+A2015060_burndate.tif,,,,,0
+A2015091_burndate.tif,,,,,0
+A2015121_burndate.tif,,,,,0
+A2015152_burndate.tif,,,,,0
+A2015182_burndate.tif,,,,,0
+A2015213_burndate.tif,2015-08-30,broadleaf forest,1200,3000,1
+A2015213_burndate.tif,2015-08-30,conifer and mixed forest,0,3000,1
+A2015213_burndate.tif,2015-08-31,conifer and mixed forest,0,3000,1
+A2015213_burndate.tif,2015-08-26,grassland,800,1400,1
+A2015213_burndate.tif,2015-08-29,grassland,800,1400,3
+A2015213_burndate.tif,2015-08-30,grassland,800,1400,3
+A2015244_burndate.tif,2015-09-06,broadleaf forest,0,800,1
+A2015244_burndate.tif,2015-09-06,broadleaf forest,800,1200,2
+A2015244_burndate.tif,2015-09-01,conifer and mixed forest,0,3000,1
+A2015244_burndate.tif,2015-09-04,grassland,0,800,1
+A2015244_burndate.tif,2015-09-05,grassland,0,800,1
+A2015244_burndate.tif,2015-09-06,grassland,0,800,4
+A2015244_burndate.tif,2015-09-02,grassland,800,1400,1
+A2015244_burndate.tif,2015-09-06,grassland,800,1400,1
+A2015244_burndate.tif,2015-09-10,grassland,800,1400,1
+A2015274_burndate.tif,,,,,0
+A2015305_burndate.tif,2015-11-12,broadleaf forest,0,800,3
+A2015305_burndate.tif,2015-11-14,broadleaf forest,0,800,1
+A2015305_burndate.tif,2015-11-17,broadleaf forest,0,800,4
+A2015305_burndate.tif,2015-11-12,broadleaf forest,800,1200,2
+A2015335_burndate.tif,,,,,0
+A2016001_burndate.tif,,,,,0
+A2016032_burndate.tif,,,,,0
+A2016061_burndate.tif,,,,,0
+A2016092_burndate.tif,,,,,0
+A2016122_burndate.tif,,,,,0
+A2016153_burndate.tif,,,,,0
+A2016183_burndate.tif,,,,,0
+A2016214_burndate.tif,,,,,0
+A2016245_burndate.tif,,,,,0
+A2016275_burndate.tif,,,,,0
+A2016306_burndate.tif,,,,,0
+A2016336_burndate.tif,,,,,0
+A2017001_burndate.tif,,,,,0
+A2017032_burndate.tif,,,,,0
+A2017060_burndate.tif,2017-03-03,broadleaf forest,800,1200,1
+A2017091_burndate.tif,2017-04-03,broadleaf forest,800,1200,1
+A2017121_burndate.tif,,,,,0
+A2017152_burndate.tif,,,,,0
+A2017182_burndate.tif,,,,,0
+A2017213_burndate.tif,2017-08-13,broadleaf forest,0,800,6
+A2017213_burndate.tif,2017-08-17,broadleaf forest,0,800,3
+A2017213_burndate.tif,2017-08-23,broadleaf forest,0,800,1
+A2017213_burndate.tif,2017-08-27,broadleaf forest,800,1200,2
+A2017213_burndate.tif,2017-08-28,broadleaf forest,800,1200,1
+A2017213_burndate.tif,2017-08-30,broadleaf forest,1200,3000,1
+A2017213_burndate.tif,2017-08-13,grassland,0,800,1
+A2017213_burndate.tif,2017-08-24,grassland,0,800,2
+A2017213_burndate.tif,2017-08-28,grassland,0,800,1
+A2017213_burndate.tif,2017-08-21,grassland,800,1400,1
+A2017213_burndate.tif,2017-08-26,grassland,800,1400,2
+A2017213_burndate.tif,2017-08-27,grassland,800,1400,5
+A2017213_burndate.tif,2017-08-28,grassland,800,1400,6
+A2017213_burndate.tif,2017-08-29,grassland,800,1400,5
+A2017213_burndate.tif,2017-08-30,grassland,800,1400,4
+A2017244_burndate.tif,2017-09-07,broadleaf forest,0,800,1
+A2017244_burndate.tif,2017-09-12,broadleaf forest,0,800,1
+A2017244_burndate.tif,2017-09-16,broadleaf forest,0,800,4
+A2017244_burndate.tif,2017-09-17,broadleaf forest,0,800,5
+A2017244_burndate.tif,2017-09-18,broadleaf forest,0,800,5
+A2017244_burndate.tif,2017-09-21,broadleaf forest,0,800,3
+A2017244_burndate.tif,2017-09-22,broadleaf forest,0,800,1
+A2017244_burndate.tif,2017-09-17,broadleaf forest,800,1200,1
+A2017244_burndate.tif,2017-09-18,broadleaf forest,800,1200,1
+A2017244_burndate.tif,2017-09-27,broadleaf forest,800,1200,1
+A2017244_burndate.tif,2017-09-15,grassland,0,800,1
+A2017244_burndate.tif,2017-09-17,grassland,0,800,1
+A2017244_burndate.tif,2017-09-19,grassland,0,800,2
+A2017244_burndate.tif,2017-09-21,grassland,0,800,1
+A2017244_burndate.tif,2017-09-01,grassland,800,1400,1
+A2017244_burndate.tif,2017-09-14,grassland,800,1400,1
+A2017244_burndate.tif,2017-09-18,grassland,800,1400,1
+A2017274_burndate.tif,2017-10-27,grassland,800,1400,1
+A2017274_burndate.tif,2017-10-18,grassland,1400,3000,2
+A2017274_burndate.tif,2017-10-20,grassland,1400,3000,1
+A2017305_burndate.tif,,,,,0
+A2017335_burndate.tif,,,,,0
+A2018001_burndate.tif,,,,,0
+A2018032_burndate.tif,,,,,0
+A2018060_burndate.tif,,,,,0
+A2018091_burndate.tif,,,,,0
+A2018121_burndate.tif,,,,,0
+A2018152_burndate.tif,,,,,0
+A2018182_burndate.tif,,,,,0
+A2018213_burndate.tif,,,,,0
+A2018244_burndate.tif,2018-09-26,grassland,0,800,2
+A2018244_burndate.tif,2018-09-29,grassland,0,800,2
+A2018244_burndate.tif,2018-09-29,grassland,1400,3000,2
+A2018244_burndate.tif,2018-09-30,grassland,1400,3000,1
+A2018274_burndate.tif,2018-10-29,broadleaf forest,0,800,1
+A2018274_burndate.tif,2018-10-02,broadleaf forest,1200,3000,1
+A2018274_burndate.tif,2018-10-06,grassland,800,1400,1
+A2018274_burndate.tif,2018-10-17,grassland,800,1400,2
+A2018274_burndate.tif,2018-10-18,grassland,800,1400,4
+A2018274_burndate.tif,2018-10-20,grassland,800,1400,3
+A2018274_burndate.tif,2018-10-24,grassland,800,1400,1
+A2018274_burndate.tif,2018-10-26,grassland,800,1400,3
+A2018274_burndate.tif,2018-10-29,grassland,800,1400,2
+A2018274_burndate.tif,2018-10-02,grassland,1400,3000,3
+A2018274_burndate.tif,2018-10-04,grassland,1400,3000,1
+A2018274_burndate.tif,2018-10-05,grassland,1400,3000,1
+A2018274_burndate.tif,2018-10-06,grassland,1400,3000,1
+A2018274_burndate.tif,2018-10-12,grassland,1400,3000,3
+A2018274_burndate.tif,2018-10-13,grassland,1400,3000,1
+A2018274_burndate.tif,2018-10-14,grassland,1400,3000,2
+A2018274_burndate.tif,2018-10-15,grassland,1400,3000,1
+A2018274_burndate.tif,2018-10-16,grassland,1400,3000,2
+A2018274_burndate.tif,2018-10-18,grassland,1400,3000,1
+A2018274_burndate.tif,2018-10-20,grassland,1400,3000,1
+A2018274_burndate.tif,2018-10-22,grassland,1400,3000,2
+A2018274_burndate.tif,2018-10-26,grassland,1400,3000,2
+A2018305_burndate.tif,2018-11-04,broadleaf forest,0,800,2
+A2018305_burndate.tif,2018-11-05,broadleaf forest,0,800,2
+A2018305_burndate.tif,2018-11-04,broadleaf forest,800,1200,1
+A2018305_burndate.tif,2018-11-05,broadleaf forest,800,1200,3
+A2018305_burndate.tif,2018-11-04,grassland,0,800,2
+A2018335_burndate.tif,,,,,0
+A2019001_burndate.tif,,,,,0
+A2019032_burndate.tif,,,,,0
+A2019060_burndate.tif,2019-03-08,broadleaf forest,0,800,5
+A2019060_burndate.tif,2019-03-12,broadleaf forest,0,800,2
+A2019060_burndate.tif,2019-03-14,broadleaf forest,0,800,4
+A2019060_burndate.tif,2019-03-16,broadleaf forest,0,800,1
+A2019060_burndate.tif,2019-03-18,broadleaf forest,0,800,6
+A2019060_burndate.tif,2019-03-19,broadleaf forest,0,800,5
+A2019060_burndate.tif,2019-03-21,broadleaf forest,0,800,6
+A2019060_burndate.tif,2019-03-22,broadleaf forest,0,800,2
+A2019060_burndate.tif,2019-03-23,broadleaf forest,0,800,8
+A2019060_burndate.tif,2019-03-24,broadleaf forest,0,800,1
+A2019060_burndate.tif,2019-03-25,broadleaf forest,0,800,3
+A2019060_burndate.tif,2019-03-26,broadleaf forest,0,800,6
+A2019060_burndate.tif,2019-03-28,broadleaf forest,0,800,10
+A2019060_burndate.tif,2019-03-29,broadleaf forest,0,800,6
+A2019060_burndate.tif,2019-03-30,broadleaf forest,0,800,4
+A2019060_burndate.tif,2019-03-31,broadleaf forest,0,800,1
+A2019060_burndate.tif,2019-03-08,broadleaf forest,800,1200,1
+A2019060_burndate.tif,2019-03-14,broadleaf forest,800,1200,3
+A2019060_burndate.tif,2019-03-16,broadleaf forest,800,1200,3
+A2019060_burndate.tif,2019-03-18,broadleaf forest,800,1200,1
+A2019060_burndate.tif,2019-03-23,broadleaf forest,800,1200,2
+A2019060_burndate.tif,2019-03-24,broadleaf forest,800,1200,1
+A2019060_burndate.tif,2019-03-26,broadleaf forest,800,1200,4
+A2019060_burndate.tif,2019-03-27,broadleaf forest,800,1200,1
+A2019060_burndate.tif,2019-03-29,broadleaf forest,800,1200,2
+A2019060_burndate.tif,2019-03-31,broadleaf forest,800,1200,1
+A2019060_burndate.tif,2019-03-25,conifer and mixed forest,0,3000,1
+A2019060_burndate.tif,2019-03-28,grassland,0,800,9
+A2019060_burndate.tif,2019-03-29,grassland,0,800,4
+A2019060_burndate.tif,2019-03-30,grassland,0,800,1
+A2019060_burndate.tif,2019-03-31,grassland,0,800,1
+A2019091_burndate.tif,2019-04-01,broadleaf forest,0,800,7
+A2019091_burndate.tif,2019-04-02,broadleaf forest,0,800,7
+A2019091_burndate.tif,2019-04-03,broadleaf forest,0,800,3
+A2019091_burndate.tif,2019-04-05,broadleaf forest,0,800,7
+A2019091_burndate.tif,2019-04-02,broadleaf forest,800,1200,2
+A2019091_burndate.tif,2019-04-01,grassland,0,800,2
+A2019091_burndate.tif,2019-04-02,grassland,0,800,1
+A2019091_burndate.tif,2019-04-03,grassland,0,800,1
+A2019091_burndate.tif,2019-04-05,grassland,0,800,1
+A2019121_burndate.tif,,,,,0
+A2019152_burndate.tif,,,,,0
+A2019182_burndate.tif,,,,,0
+A2019213_burndate.tif,2019-08-29,broadleaf forest,0,800,2
+A2019213_burndate.tif,2019-08-30,broadleaf forest,0,800,1
+A2019213_burndate.tif,2019-08-31,broadleaf forest,0,800,3
+A2019213_burndate.tif,2019-08-28,broadleaf forest,800,1200,1
+A2019213_burndate.tif,2019-08-30,broadleaf forest,800,1200,4
+A2019213_burndate.tif,2019-08-29,grassland,0,800,1
+A2019213_burndate.tif,2019-08-30,grassland,0,800,11
+A2019213_burndate.tif,2019-08-31,grassland,0,800,3
+A2019213_burndate.tif,2019-08-28,grassland,800,1400,1
+A2019213_burndate.tif,2019-08-29,grassland,800,1400,7
+A2019213_burndate.tif,2019-08-30,grassland,800,1400,15
+A2019213_burndate.tif,2019-08-31,grassland,800,1400,2
+A2019244_burndate.tif,2019-09-01,broadleaf forest,0,800,1
+A2019244_burndate.tif,2019-09-01,broadleaf forest,800,1200,2
+A2019244_burndate.tif,2019-09-02,broadleaf forest,800,1200,1
+A2019244_burndate.tif,2019-09-01,grassland,0,800,1
+A2019244_burndate.tif,2019-09-03,grassland,0,800,14
+A2019244_burndate.tif,2019-09-05,grassland,0,800,2
+A2019244_burndate.tif,2019-09-06,grassland,0,800,1
+A2019244_burndate.tif,2019-09-07,grassland,0,800,1
+A2019244_burndate.tif,2019-09-08,grassland,0,800,1
+A2019244_burndate.tif,2019-09-01,grassland,800,1400,7
+A2019244_burndate.tif,2019-09-02,grassland,800,1400,1
+A2019244_burndate.tif,2019-09-03,grassland,800,1400,3
+A2019274_burndate.tif,2019-10-29,broadleaf forest,800,1200,1
+A2019274_burndate.tif,2019-10-29,conifer and mixed forest,0,3000,2
+A2019274_burndate.tif,2019-10-27,grassland,800,1400,1
+A2019305_burndate.tif,2019-11-01,grassland,1400,3000,1
+A2019305_burndate.tif,2019-11-03,grassland,1400,3000,1
+A2019305_burndate.tif,2019-11-04,grassland,1400,3000,1
+A2019305_burndate.tif,2019-11-13,grassland,1400,3000,2
+A2019335_burndate.tif,,,,,0
+A2020001_burndate.tif,,,,,0
+A2020032_burndate.tif,,,,,0
+A2020061_burndate.tif,2020-03-03,grassland,800,1400,2
+A2020061_burndate.tif,2020-03-01,grassland,1400,3000,1
+A2020061_burndate.tif,2020-03-09,grassland,1400,3000,1
+A2020092_burndate.tif,2020-04-04,broadleaf forest,0,800,13
+A2020092_burndate.tif,2020-04-06,broadleaf forest,0,800,2
+A2020092_burndate.tif,2020-04-07,broadleaf forest,0,800,6
+A2020092_burndate.tif,2020-04-08,broadleaf forest,0,800,7
+A2020092_burndate.tif,2020-04-09,broadleaf forest,0,800,2
+A2020092_burndate.tif,2020-04-10,broadleaf forest,0,800,5
+A2020092_burndate.tif,2020-04-12,broadleaf forest,0,800,5
+A2020092_burndate.tif,2020-04-14,broadleaf forest,0,800,3
+A2020092_burndate.tif,2020-04-16,broadleaf forest,0,800,1
+A2020092_burndate.tif,2020-04-04,broadleaf forest,800,1200,1
+A2020092_burndate.tif,2020-04-05,broadleaf forest,800,1200,5
+A2020092_burndate.tif,2020-04-06,broadleaf forest,800,1200,3
+A2020092_burndate.tif,2020-04-07,broadleaf forest,800,1200,2
+A2020092_burndate.tif,2020-04-08,broadleaf forest,800,1200,6
+A2020092_burndate.tif,2020-04-09,broadleaf forest,800,1200,12
+A2020092_burndate.tif,2020-04-10,broadleaf forest,800,1200,5
+A2020092_burndate.tif,2020-04-12,broadleaf forest,1200,3000,1
+A2020092_burndate.tif,2020-04-17,broadleaf forest,1200,3000,1
+A2020092_burndate.tif,2020-04-04,grassland,0,800,2
+A2020092_burndate.tif,2020-04-07,grassland,0,800,1
+A2020092_burndate.tif,2020-04-08,grassland,0,800,3
+A2020092_burndate.tif,2020-04-05,grassland,800,1400,1
+A2020092_burndate.tif,2020-04-07,grassland,800,1400,1
+A2020092_burndate.tif,2020-04-09,grassland,800,1400,1
+A2020092_burndate.tif,2020-04-17,grassland,1400,3000,6
+A2020092_burndate.tif,2020-04-19,grassland,1400,3000,1
+A2020122_burndate.tif,,,,,0
+A2020153_burndate.tif,,,,,0
+A2020183_burndate.tif,,,,,0
+A2020214_burndate.tif,,,,,0
+A2020245_burndate.tif,,,,,0
+A2020275_burndate.tif,,,,,0
+A2020306_burndate.tif,,,,,0
+A2020336_burndate.tif,,,,,0
+A2021001_burndate.tif,,,,,0
+A2021032_burndate.tif,,,,,0
+A2021060_burndate.tif,,,,,0
+A2021091_burndate.tif,,,,,0
+A2021121_burndate.tif,,,,,0
+A2021152_burndate.tif,,,,,0
+A2021182_burndate.tif,,,,,0
+A2021213_burndate.tif,2021-08-01,broadleaf forest,0,800,2
+A2021213_burndate.tif,2021-08-05,broadleaf forest,0,800,1
+A2021213_burndate.tif,2021-08-16,broadleaf forest,800,1200,4
+A2021213_burndate.tif,2021-08-18,broadleaf forest,800,1200,1
+A2021213_burndate.tif,2021-08-24,broadleaf forest,800,1200,1
+A2021213_burndate.tif,2021-08-28,broadleaf forest,800,1200,1
+A2021213_burndate.tif,2021-08-12,broadleaf forest,1200,3000,1
+A2021213_burndate.tif,2021-08-15,broadleaf forest,1200,3000,2
+A2021213_burndate.tif,2021-08-17,broadleaf forest,1200,3000,2
+A2021213_burndate.tif,2021-08-20,broadleaf forest,1200,3000,2
+A2021213_burndate.tif,2021-08-21,broadleaf forest,1200,3000,1
+A2021213_burndate.tif,2021-08-22,broadleaf forest,1200,3000,1
+A2021213_burndate.tif,2021-08-16,conifer and mixed forest,0,3000,1
+A2021213_burndate.tif,2021-08-18,conifer and mixed forest,0,3000,1
+A2021213_burndate.tif,2021-08-28,conifer and mixed forest,0,3000,1
+A2021213_burndate.tif,2021-08-05,grassland,0,800,1
+A2021213_burndate.tif,2021-08-12,grassland,800,1400,2
+A2021213_burndate.tif,2021-08-14,grassland,800,1400,2
+A2021213_burndate.tif,2021-08-15,grassland,800,1400,5
+A2021213_burndate.tif,2021-08-16,grassland,800,1400,10
+A2021213_burndate.tif,2021-08-17,grassland,800,1400,10
+A2021213_burndate.tif,2021-08-18,grassland,800,1400,4
+A2021213_burndate.tif,2021-08-19,grassland,800,1400,3
+A2021213_burndate.tif,2021-08-20,grassland,800,1400,4
+A2021213_burndate.tif,2021-08-21,grassland,800,1400,2
+A2021213_burndate.tif,2021-08-22,grassland,800,1400,4
+A2021213_burndate.tif,2021-08-23,grassland,800,1400,2
+A2021213_burndate.tif,2021-08-24,grassland,800,1400,1
+A2021213_burndate.tif,2021-08-12,grassland,1400,3000,3
+A2021213_burndate.tif,2021-08-13,grassland,1400,3000,1
+A2021213_burndate.tif,2021-08-14,grassland,1400,3000,1
+A2021213_burndate.tif,2021-08-15,grassland,1400,3000,6
+A2021213_burndate.tif,2021-08-16,grassland,1400,3000,6
+A2021213_burndate.tif,2021-08-17,grassland,1400,3000,3
+A2021213_burndate.tif,2021-08-18,grassland,1400,3000,6
+A2021213_burndate.tif,2021-08-19,grassland,1400,3000,5
+A2021213_burndate.tif,2021-08-22,grassland,1400,3000,3
+A2021213_burndate.tif,2021-08-23,grassland,1400,3000,1
+A2021213_burndate.tif,2021-08-26,grassland,1400,3000,1
+A2021244_burndate.tif,2021-09-04,broadleaf forest,1200,3000,1
+A2021274_burndate.tif,,,,,0
+A2021305_burndate.tif,,,,,0
+A2021335_burndate.tif,,,,,0
+A2022001_burndate.tif,,,,,0
+A2022032_burndate.tif,,,,,0
+A2022060_burndate.tif,2022-03-15,broadleaf forest,0,800,1
+A2022060_burndate.tif,2022-03-17,broadleaf forest,800,1200,2
+A2022060_burndate.tif,2022-03-18,broadleaf forest,800,1200,1
+A2022060_burndate.tif,2022-03-20,broadleaf forest,800,1200,3
+A2022060_burndate.tif,2022-03-21,broadleaf forest,800,1200,2
+A2022060_burndate.tif,2022-03-22,broadleaf forest,800,1200,1
+A2022060_burndate.tif,2022-03-23,broadleaf forest,800,1200,1
+A2022091_burndate.tif,,,,,0
+A2022121_burndate.tif,,,,,0
+A2022152_burndate.tif,,,,,0
+A2022182_burndate.tif,,,,,0
+A2022213_burndate.tif,,,,,0
+A2022244_burndate.tif,,,,,0
+A2022274_burndate.tif,,,,,0
+A2022305_burndate.tif,,,,,0
+A2022335_burndate.tif,,,,,0
+A2023001_burndate.tif,,,,,0
+A2023032_burndate.tif,,,,,0
+A2023060_burndate.tif,,,,,0
+A2023091_burndate.tif,,,,,0
+A2023121_burndate.tif,,,,,0
+A2023152_burndate.tif,,,,,0
+A2023182_burndate.tif,,,,,0
+A2023213_burndate.tif,,,,,0
+A2023274_burndate.tif,2023-10-22,broadleaf forest,0,800,1
+A2023274_burndate.tif,2023-10-30,broadleaf forest,0,800,2
+A2023274_burndate.tif,2023-10-22,grassland,0,800,3
+A2023274_burndate.tif,2023-10-29,grassland,0,800,1
+A2023274_burndate.tif,2023-10-30,grassland,0,800,1
+A2023305_burndate.tif,,,,,0
+A2023335_burndate.tif,,,,,0
+A2024001_burndate.tif,2024-01-25,broadleaf forest,0,800,1
+A2024001_burndate.tif,2024-01-29,broadleaf forest,800,1200,1
+A2024001_burndate.tif,2024-01-31,broadleaf forest,800,1200,1
+A2024032_burndate.tif,2024-02-02,grassland,0,800,8
+A2024032_burndate.tif,2024-02-03,grassland,0,800,1
+A2024061_burndate.tif,2024-03-22,grassland,1400,3000,1
+A2024061_burndate.tif,2024-03-26,grassland,1400,3000,1
+A2024092_burndate.tif,,,,,0
+A2024122_burndate.tif,,,,,0
+A2024153_burndate.tif,,,,,0
+A2024214_burndate.tif,2024-08-11,broadleaf forest,0,800,7
+A2024214_burndate.tif,2024-08-12,broadleaf forest,0,800,1
+A2024214_burndate.tif,2024-08-13,broadleaf forest,0,800,1
+A2024214_burndate.tif,2024-08-14,broadleaf forest,0,800,13
+A2024214_burndate.tif,2024-08-15,broadleaf forest,0,800,7
+A2024214_burndate.tif,2024-08-16,broadleaf forest,0,800,12
+A2024214_burndate.tif,2024-08-17,broadleaf forest,0,800,2
+A2024214_burndate.tif,2024-08-18,broadleaf forest,0,800,8
+A2024214_burndate.tif,2024-08-19,broadleaf forest,0,800,4
+A2024214_burndate.tif,2024-08-20,broadleaf forest,0,800,1
+A2024214_burndate.tif,2024-08-16,broadleaf forest,800,1200,2
+A2024214_burndate.tif,2024-08-19,broadleaf forest,800,1200,1
+A2024214_burndate.tif,2024-08-10,grassland,0,800,3
+A2024214_burndate.tif,2024-08-11,grassland,0,800,4
+A2024214_burndate.tif,2024-08-12,grassland,0,800,3
+A2024214_burndate.tif,2024-08-13,grassland,0,800,4
+A2024214_burndate.tif,2024-08-14,grassland,0,800,3
+A2024214_burndate.tif,2024-08-15,grassland,0,800,1
+A2024214_burndate.tif,2024-08-16,grassland,0,800,4
+A2024214_burndate.tif,2024-08-17,grassland,0,800,1
+A2024214_burndate.tif,2024-08-18,grassland,0,800,4
+A2024214_burndate.tif,2024-08-19,grassland,0,800,1
+A2024214_burndate.tif,2024-08-13,grassland,800,1400,2
+A2024214_burndate.tif,2024-08-17,grassland,800,1400,1
+A2024245_burndate.tif,2024-09-02,grassland,0,800,1
+A2024275_burndate.tif,,,,,0
+A2024306_burndate.tif,2024-11-06,grassland,1400,3000,1
+A2024336_burndate.tif,,,,,0
+A2025001_burndate.tif,,,,,0
+A2025032_burndate.tif,,,,,0
+A2025060_burndate.tif,,,,,0
+A2025091_burndate.tif,,,,,0
+A2025152_burndate.tif,,,,,0
+A2025182_burndate.tif,2025-07-07,broadleaf forest,0,800,1
+A2025182_burndate.tif,2025-07-10,broadleaf forest,0,800,3
+A2025182_burndate.tif,2025-07-13,broadleaf forest,0,800,2
+A2025182_burndate.tif,2025-07-14,broadleaf forest,0,800,1
+A2025182_burndate.tif,2025-07-23,broadleaf forest,0,800,1
+A2025182_burndate.tif,2025-07-25,broadleaf forest,0,800,1
+A2025182_burndate.tif,2025-07-27,broadleaf forest,0,800,1
+A2025182_burndate.tif,2025-07-29,broadleaf forest,0,800,4
+A2025182_burndate.tif,2025-07-30,broadleaf forest,0,800,1
+A2025182_burndate.tif,2025-07-07,broadleaf forest,800,1200,1
+A2025182_burndate.tif,2025-07-09,broadleaf forest,800,1200,1
+A2025182_burndate.tif,2025-07-12,broadleaf forest,800,1200,1
+A2025182_burndate.tif,2025-07-13,broadleaf forest,800,1200,2
+A2025182_burndate.tif,2025-07-15,broadleaf forest,800,1200,1
+A2025182_burndate.tif,2025-07-16,broadleaf forest,800,1200,1
+A2025182_burndate.tif,2025-07-18,broadleaf forest,800,1200,4
+A2025182_burndate.tif,2025-07-22,broadleaf forest,800,1200,1
+A2025182_burndate.tif,2025-07-24,broadleaf forest,800,1200,1
+A2025182_burndate.tif,2025-07-24,broadleaf forest,1200,3000,1
+A2025182_burndate.tif,2025-07-25,broadleaf forest,1200,3000,1
+A2025182_burndate.tif,2025-07-02,grassland,0,800,1
+A2025182_burndate.tif,2025-07-22,grassland,0,800,1
+A2025182_burndate.tif,2025-07-23,grassland,0,800,1
+A2025182_burndate.tif,2025-07-27,grassland,0,800,2
+A2025182_burndate.tif,2025-07-29,grassland,0,800,4
+A2025182_burndate.tif,2025-07-02,grassland,800,1400,1
+A2025182_burndate.tif,2025-07-05,grassland,800,1400,3
+A2025182_burndate.tif,2025-07-07,grassland,800,1400,4
+A2025182_burndate.tif,2025-07-09,grassland,800,1400,2
+A2025182_burndate.tif,2025-07-13,grassland,800,1400,2
+A2025182_burndate.tif,2025-07-14,grassland,800,1400,3
+A2025182_burndate.tif,2025-07-18,grassland,800,1400,1
+A2025182_burndate.tif,2025-07-22,grassland,800,1400,1
+A2025182_burndate.tif,2025-07-25,grassland,800,1400,4
+A2025182_burndate.tif,2025-07-26,grassland,800,1400,1
+A2025182_burndate.tif,2025-07-27,grassland,800,1400,1
+A2025182_burndate.tif,2025-07-28,grassland,800,1400,3
+A2025182_burndate.tif,2025-07-29,grassland,800,1400,1
+A2025182_burndate.tif,2025-07-24,grassland,1400,3000,3
+A2025182_burndate.tif,2025-07-25,grassland,1400,3000,1
+A2025182_burndate.tif,2025-07-28,grassland,1400,3000,8
+A2025182_burndate.tif,2025-07-29,grassland,1400,3000,1
+A2025305_burndate.tif,,,,,0
+A2025335_burndate.tif,,,,,0

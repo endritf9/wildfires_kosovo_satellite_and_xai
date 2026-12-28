@@ -1,0 +1,340 @@
+{
+ "viirs, all natural vegetation": {
+  "fires": 2761,
+  "trend_of_number": {
+   "n_years": 14,
+   "tau": 0.143,
+   "p": 0.5112,
+   "sen_slope_per_year": 5.5
+  },
+  "effis_ratio": {
+   "years": [
+    2012,
+    2025
+   ],
+   "factor": 4.99,
+   "ci95": [
+    2.02,
+    15.14
+   ],
+   "p_permutation": 0.002
+  },
+  "spring": {
+   "share_before": 0.274,
+   "share_after": 0.541,
+   "difference": 0.267,
+   "ci95": [
+    0.035,
+    0.418
+   ],
+   "years_before": 4,
+   "years_after": 10
+  },
+  "robust": {
+   "leave_one_year_out": [
+    0.195,
+    0.308
+   ],
+   "lowest_without_year": 2012,
+   "median_yearly_share": [
+    0.288,
+    0.463
+   ],
+   "trend_of_share": {
+    "n_years": 14,
+    "tau": 0.187,
+    "p": 0.3811,
+    "sen_slope_per_year": 0.017
+   },
+   "spring_fires_per_year": [
+    54.0,
+    106.7
+   ],
+   "trend_spring_fires": {
+    "n_years": 14,
+    "tau": 0.143,
+    "p": 0.5112,
+    "sen_slope_per_year": 3.2
+   },
+   "summer_fires_per_year": [
+    130.5,
+    81.6
+   ],
+   "trend_summer_fires": {
+    "n_years": 14,
+    "tau": 0.055,
+    "p": 0.8267,
+    "sen_slope_per_year": 2.0
+   }
+  },
+  "without_2022": {
+   "spring": {
+    "share_before": 0.274,
+    "share_after": 0.512,
+    "difference": 0.238,
+    "ci95": [
+     0.017,
+     0.388
+    ],
+    "years_before": 4,
+    "years_after": 9
+   },
+   "trend_of_number": {
+    "n_years": 13,
+    "tau": 0.179,
+    "p": 0.4277,
+    "sen_slope_per_year": 7.188
+   },
+   "effis_ratio": {
+    "years": [
+     2012,
+     2025
+    ],
+    "factor": 4.75,
+    "ci95": [
+     1.91,
+     14.09
+    ],
+    "p_permutation": 0.0047
+   }
+  }
+ },
+ "modis, all natural vegetation": {
+  "fires": 1387,
+  "trend_of_number": {
+   "n_years": 23,
+   "tau": 0.281,
+   "p": 0.0643,
+   "sen_slope_per_year": 1.462
+  },
+  "effis_ratio": {
+   "years": [
+    2006,
+    2025
+   ],
+   "factor": 9.63,
+   "ci95": [
+    4.22,
+    21.85
+   ],
+   "p_permutation": 0.0005
+  },
+  "spring": {
+   "share_before": 0.304,
+   "share_after": 0.53,
+   "difference": 0.226,
+   "ci95": [
+    0.034,
+    0.394
+   ],
+   "years_before": 13,
+   "years_after": 10
+  },
+  "robust": {
+   "leave_one_year_out": [
+    0.157,
+    0.259
+   ],
+   "lowest_without_year": 2019,
+   "median_yearly_share": [
+    0.345,
+    0.477
+   ],
+   "trend_of_share": {
+    "n_years": 23,
+    "tau": 0.012,
+    "p": 0.9579,
+    "sen_slope_per_year": 0.001
+   },
+   "spring_fires_per_year": [
+    17.5,
+    33.9
+   ],
+   "trend_spring_fires": {
+    "n_years": 23,
+    "tau": 0.15,
+    "p": 0.3276,
+    "sen_slope_per_year": 0.6
+   },
+   "summer_fires_per_year": [
+    34.5,
+    27.2
+   ],
+   "trend_summer_fires": {
+    "n_years": 23,
+    "tau": 0.17,
+    "p": 0.267,
+    "sen_slope_per_year": 0.857
+   }
+  },
+  "without_2022": {
+   "spring": {
+    "share_before": 0.304,
+    "share_after": 0.509,
+    "difference": 0.205,
+    "ci95": [
+     0.004,
+     0.378
+    ],
+    "years_before": 13,
+    "years_after": 9
+   },
+   "trend_of_number": {
+    "n_years": 22,
+    "tau": 0.29,
+    "p": 0.0625,
+    "sen_slope_per_year": 1.667
+   },
+   "effis_ratio": {
+    "years": [
+     2006,
+     2025
+    ],
+    "factor": 8.84,
+    "ci95": [
+     3.77,
+     19.79
+    ],
+    "p_permutation": 0.0013
+   }
+  }
+ },
+ "viirs, forest": {
+  "fires": 1229,
+  "trend_of_number": {
+   "n_years": 14,
+   "tau": 0.121,
+   "p": 0.5841,
+   "sen_slope_per_year": 2.0
+  },
+  "effis_ratio": {
+   "years": [
+    2012,
+    2025
+   ],
+   "factor": 5.27,
+   "ci95": [
+    2.14,
+    15.22
+   ],
+   "p_permutation": 0.0013
+  },
+  "spring": {
+   "share_before": 0.373,
+   "share_after": 0.644,
+   "difference": 0.27,
+   "ci95": [
+    -0.081,
+    0.453
+   ],
+   "years_before": 4,
+   "years_after": 10
+  },
+  "robust": {
+   "leave_one_year_out": [
+    0.097,
+    0.334
+   ],
+   "lowest_without_year": 2012,
+   "median_yearly_share": [
+    0.468,
+    0.532
+   ],
+   "trend_of_share": {
+    "n_years": 14,
+    "tau": 0.121,
+    "p": 0.5841,
+    "sen_slope_per_year": 0.011
+   },
+   "spring_fires_per_year": [
+    32.8,
+    56.5
+   ],
+   "trend_spring_fires": {
+    "n_years": 14,
+    "tau": 0.132,
+    "p": 0.5464,
+    "sen_slope_per_year": 0.889
+   },
+   "summer_fires_per_year": [
+    49.5,
+    28.5
+   ],
+   "trend_summer_fires": {
+    "n_years": 14,
+    "tau": 0.121,
+    "p": 0.5829,
+    "sen_slope_per_year": 1.0
+   }
+  }
+ },
+ "modis, forest": {
+  "fires": 669,
+  "trend_of_number": {
+   "n_years": 23,
+   "tau": 0.265,
+   "p": 0.0803,
+   "sen_slope_per_year": 0.625
+  },
+  "effis_ratio": {
+   "years": [
+    2006,
+    2025
+   ],
+   "factor": 9.02,
+   "ci95": [
+    4.35,
+    18.65
+   ],
+   "p_permutation": 0.0003
+  },
+  "spring": {
+   "share_before": 0.418,
+   "share_after": 0.641,
+   "difference": 0.224,
+   "ci95": [
+    -0.005,
+    0.393
+   ],
+   "years_before": 13,
+   "years_after": 10
+  },
+  "robust": {
+   "leave_one_year_out": [
+    0.155,
+    0.258
+   ],
+   "lowest_without_year": 2019,
+   "median_yearly_share": [
+    0.5,
+    0.494
+   ],
+   "trend_of_share": {
+    "n_years": 23,
+    "tau": -0.028,
+    "p": 0.874,
+    "sen_slope_per_year": -0.001
+   },
+   "spring_fires_per_year": [
+    10.9,
+    21.1
+   ],
+   "trend_spring_fires": {
+    "n_years": 23,
+    "tau": 0.178,
+    "p": 0.2434,
+    "sen_slope_per_year": 0.263
+   },
+   "summer_fires_per_year": [
+    13.5,
+    10.7
+   ],
+   "trend_summer_fires": {
+    "n_years": 23,
+    "tau": 0.198,
+    "p": 0.1938,
+    "sen_slope_per_year": 0.35
+   }
+  }
+ }
+}

@@ -1,0 +1,12 @@
+centre_in_kosovo,status,season,perimeters
+False,excluded: November to January,winter,1
+False,used in the models,spring,6
+False,used in the models,summer,6
+True,excluded: November to January,winter,37
+True,excluded: no 250 m cell inside Kosovo,spring,2
+True,excluded: no 250 m cell inside Kosovo,summer,2
+True,excluded: no 250 m cell inside Kosovo,winter,1
+True,excluded: no cell of natural vegetation,spring,2
+True,excluded: no cell of natural vegetation,summer,19
+True,used in the models,spring,568
+True,used in the models,summer,437

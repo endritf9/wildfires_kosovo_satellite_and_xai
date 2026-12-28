@@ -1,0 +1,13 @@
+kind,group,km2,high_spring,high_summer,high_both
+vegetation,broadleaf forest,4959.75,0.234,0.125,0.087
+vegetation,conifer and mixed forest,285.688,0.031,0.048,0.013
+vegetation,grassland with trees,1407.875,0.184,0.273,0.123
+vegetation,open grassland,1858.062,0.147,0.368,0.118
+elevation,0-600,1986.562,0.152,0.204,0.079
+elevation,600-800,2501.75,0.243,0.268,0.13
+elevation,800-1000,1749.312,0.231,0.127,0.087
+elevation,1000-1200,765.0,0.255,0.119,0.081
+elevation,1200-1400,439.75,0.242,0.176,0.145
+elevation,1400-1600,361.75,0.174,0.194,0.135
+elevation,1600-2700,707.25,0.034,0.234,0.029
+high conifer belt,conifer and mixed forest above 1450 m,180.188,0.0,0.035,0.0

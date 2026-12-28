@@ -1,0 +1,9 @@
+kind,season,group,available_share,burned_share,ratio,low,high,fires,cells
+vegetation,spring,broadleaf forest,0.5827,0.6638,1.1392,1.0536,1.2152,574,4917
+vegetation,spring,conifer and mixed forest,0.0336,0.0016,0.0485,0.0059,0.1106,574,4917
+vegetation,spring,grassland with trees,0.1654,0.1564,0.9455,0.8374,1.0625,574,4917
+vegetation,spring,open grassland,0.2183,0.1782,0.8161,0.6423,1.0086,574,4917
+vegetation,summer,broadleaf forest,0.5827,0.3198,0.5488,0.4407,0.6869,443,5851
+vegetation,summer,conifer and mixed forest,0.0336,0.0128,0.3819,0.183,0.6415,443,5851
+vegetation,summer,grassland with trees,0.1654,0.193,1.1665,1.0366,1.2851,443,5851
+vegetation,summer,open grassland,0.2183,0.4744,2.1733,1.8127,2.4611,443,5851

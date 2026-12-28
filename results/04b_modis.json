@@ -1,0 +1,179 @@
+{
+ "years": [
+  2003,
+  2022
+ ],
+ "km2_total": 509.0,
+ "trend_of_area": {
+  "n_years": 20,
+  "tau": 0.132,
+  "p": 0.4338,
+  "sen_slope_per_year": 0.438
+ },
+ "spring": {
+  "share_before": 0.041,
+  "share_after": 0.426,
+  "difference": 0.385,
+  "ci95": [
+   -0.04,
+   0.671
+  ],
+  "years_before": 10,
+  "years_after": 6
+ },
+ "robust": {
+  "leave_one_year_out": [
+   0.266,
+   0.482
+  ],
+  "lowest_without_year": 2020,
+  "median_yearly_share": [
+   0.003,
+   0.307
+  ],
+  "trend_of_share": {
+   "n_years": 16,
+   "tau": 0.092,
+   "p": 0.6337,
+   "sen_slope_per_year": 0.0
+  },
+  "spring_fires_per_year": [
+   1.2,
+   7.6
+  ],
+  "trend_spring_fires": {
+   "n_years": 20,
+   "tau": 0.095,
+   "p": 0.5438,
+   "sen_slope_per_year": 0.0
+  },
+  "summer_fires_per_year": [
+   23.5,
+   9.8
+  ],
+  "trend_summer_fires": {
+   "n_years": 20,
+   "tau": 0.021,
+   "p": 0.9184,
+   "sen_slope_per_year": 0.0
+  }
+ },
+ "share_of_groups": {
+  "spring": {
+   "broadleaf forest": 0.826,
+   "conifer and mixed forest": 0.003,
+   "grassland": 0.171
+  },
+  "summer": {
+   "broadleaf forest": 0.322,
+   "conifer and mixed forest": 0.01,
+   "grassland": 0.668
+  },
+  "winter": {
+   "broadleaf forest": 0.108,
+   "conifer and mixed forest": 0.0,
+   "grassland": 0.892
+  }
+ },
+ "all_available_files": {
+  "years": [
+   2003,
+   2025
+  ],
+  "km2_total": 550.4,
+  "trend_of_area": {
+   "n_years": 23,
+   "tau": 0.142,
+   "p": 0.3537,
+   "sen_slope_per_year": 0.307
+  },
+  "spring": {
+   "share_before": 0.041,
+   "share_after": 0.334,
+   "difference": 0.293,
+   "ci95": [
+    -0.062,
+    0.541
+   ],
+   "years_before": 10,
+   "years_after": 9
+  },
+  "robust": {
+   "leave_one_year_out": [
+    0.186,
+    0.348
+   ],
+   "lowest_without_year": 2019,
+   "median_yearly_share": [
+    0.003,
+    0.026
+   ],
+   "trend_of_share": {
+    "n_years": 19,
+    "tau": -0.029,
+    "p": 0.8812,
+    "sen_slope_per_year": 0.0
+   },
+   "spring_fires_per_year": [
+    1.2,
+    5.6
+   ],
+   "trend_spring_fires": {
+    "n_years": 23,
+    "tau": 0.043,
+    "p": 0.7693,
+    "sen_slope_per_year": 0.0
+   },
+   "summer_fires_per_year": [
+    23.5,
+    10.7
+   ],
+   "trend_summer_fires": {
+    "n_years": 23,
+    "tau": 0.115,
+    "p": 0.4446,
+    "sen_slope_per_year": 0.0
+   }
+  },
+  "share_of_groups": {
+   "spring": {
+    "broadleaf forest": 0.799,
+    "conifer and mixed forest": 0.003,
+    "grassland": 0.198
+   },
+   "summer": {
+    "broadleaf forest": 0.34,
+    "conifer and mixed forest": 0.009,
+    "grassland": 0.651
+   },
+   "winter": {
+    "broadleaf forest": 0.116,
+    "conifer and mixed forest": 0.0,
+    "grassland": 0.884
+   }
+  }
+ },
+ "greening_of_broadleaf_forest": {
+  "0-800": {
+   "half_green_day": 111,
+   "half_green_date": "04-21",
+   "spring_fires": 437,
+   "median_fire_date": "03-29",
+   "share_of_spring_fires_before": 0.892
+  },
+  "800-1200": {
+   "half_green_day": 114,
+   "half_green_date": "04-24",
+   "spring_fires": 235,
+   "median_fire_date": "03-30",
+   "share_of_spring_fires_before": 0.902
+  },
+  "1200-3000": {
+   "half_green_day": 121,
+   "half_green_date": "05-01",
+   "spring_fires": 21,
+   "median_fire_date": "03-26",
+   "share_of_spring_fires_before": 0.905
+  }
+ }
+}

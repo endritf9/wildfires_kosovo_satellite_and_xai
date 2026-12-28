@@ -1,0 +1,6 @@
+# keep the original data byte for byte, so that the checksums stay valid
+data/** -text
+results/** -text
+source_data/** -text
+*.py text eol=lf
+*.md text eol=lf

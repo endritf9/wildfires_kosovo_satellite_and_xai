@@ -1,0 +1,9 @@
+sensor,years,fires_in,n,map,auc,low,high,in_top_20
+viirs,2012-2015,spring,216,spring,0.628,0.586,0.671,0.338
+viirs,2012-2015,spring,216,summer,0.611,0.571,0.655,0.329
+viirs,2012-2015,summer,522,spring,0.51,0.47,0.554,0.236
+viirs,2012-2015,summer,522,summer,0.659,0.628,0.687,0.4
+modis,2003-2011,spring,165,spring,0.614,0.55,0.666,0.327
+modis,2003-2011,spring,165,summer,0.53,0.469,0.587,0.242
+modis,2003-2011,summer,284,spring,0.536,0.482,0.588,0.292
+modis,2003-2011,summer,284,summer,0.677,0.637,0.713,0.461

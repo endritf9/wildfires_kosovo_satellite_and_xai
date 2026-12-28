@@ -1,0 +1,49 @@
+model,validation,trained,tested,auc_mean,auc_std,pr_auc_mean,pr_auc_std,brier_mean,brier_std,top20_mean,top20_std
+gradient boosting,later years,spring,spring,0.74,0.013,0.339,0.015,0.131,0.002,0.499,0.024
+gradient boosting,later years,summer,summer,0.668,0.012,0.268,0.012,0.149,0.002,0.397,0.018
+gradient boosting,random,spring,spring,0.862,0.002,0.565,0.005,0.101,0.001,0.739,0.008
+gradient boosting,random,summer,summer,0.857,0.002,0.577,0.007,0.1,0.0,0.74,0.004
+gradient boosting,space,both,spring,0.77,0.006,0.371,0.014,0.122,0.001,0.554,0.012
+gradient boosting,space,both,summer,0.734,0.004,0.348,0.011,0.126,0.001,0.519,0.014
+gradient boosting,space,spring,spring,0.784,0.007,0.39,0.016,0.12,0.002,0.574,0.015
+gradient boosting,space,spring,summer,0.645,0.007,0.279,0.016,0.139,0.002,0.406,0.017
+gradient boosting,space,summer,spring,0.703,0.007,0.288,0.011,0.135,0.002,0.446,0.012
+gradient boosting,space,summer,summer,0.746,0.011,0.357,0.01,0.126,0.001,0.508,0.015
+gradient boosting,"space, no shared fire",both,spring,0.766,0.007,0.367,0.015,0.122,0.002,0.549,0.015
+gradient boosting,"space, no shared fire",both,summer,0.721,0.005,0.341,0.013,0.127,0.001,0.508,0.017
+gradient boosting,"space, no shared fire",spring,spring,0.78,0.007,0.381,0.015,0.121,0.002,0.566,0.016
+gradient boosting,"space, no shared fire",spring,summer,0.643,0.007,0.276,0.016,0.139,0.002,0.402,0.014
+gradient boosting,"space, no shared fire",summer,spring,0.702,0.01,0.291,0.015,0.135,0.002,0.447,0.022
+gradient boosting,"space, no shared fire",summer,summer,0.73,0.011,0.346,0.013,0.128,0.002,0.494,0.015
+logistic regression,later years,spring,spring,0.686,0.01,0.274,0.008,0.134,0.002,0.411,0.019
+logistic regression,later years,summer,summer,0.671,0.01,0.264,0.011,0.143,0.002,0.416,0.017
+logistic regression,random,spring,spring,0.746,0.002,0.334,0.003,0.125,0.0,0.495,0.007
+logistic regression,random,summer,summer,0.76,0.002,0.381,0.005,0.121,0.0,0.573,0.006
+logistic regression,space,both,spring,0.711,0.005,0.314,0.008,0.129,0.001,0.457,0.007
+logistic regression,space,both,summer,0.719,0.003,0.331,0.007,0.127,0.001,0.498,0.012
+logistic regression,space,spring,spring,0.719,0.007,0.3,0.011,0.129,0.001,0.45,0.018
+logistic regression,space,spring,summer,0.68,0.006,0.284,0.011,0.133,0.001,0.436,0.017
+logistic regression,space,summer,spring,0.665,0.002,0.285,0.005,0.134,0.0,0.396,0.004
+logistic regression,space,summer,summer,0.73,0.006,0.342,0.008,0.126,0.001,0.517,0.013
+logistic regression,"space, no shared fire",both,spring,0.709,0.005,0.312,0.009,0.129,0.001,0.454,0.007
+logistic regression,"space, no shared fire",both,summer,0.715,0.004,0.328,0.008,0.127,0.001,0.494,0.013
+logistic regression,"space, no shared fire",spring,spring,0.717,0.008,0.298,0.012,0.13,0.001,0.446,0.019
+logistic regression,"space, no shared fire",spring,summer,0.679,0.007,0.282,0.011,0.133,0.001,0.435,0.018
+logistic regression,"space, no shared fire",summer,spring,0.664,0.002,0.284,0.005,0.134,0.0,0.395,0.006
+logistic regression,"space, no shared fire",summer,summer,0.725,0.006,0.338,0.009,0.126,0.001,0.511,0.011
+random forest,later years,spring,spring,0.744,0.013,0.342,0.015,0.125,0.002,0.506,0.021
+random forest,later years,summer,summer,0.683,0.012,0.27,0.01,0.136,0.002,0.424,0.024
+random forest,random,spring,spring,0.868,0.002,0.588,0.005,0.1,0.0,0.758,0.005
+random forest,random,summer,summer,0.858,0.002,0.59,0.007,0.1,0.0,0.742,0.007
+random forest,space,both,spring,0.768,0.006,0.377,0.019,0.121,0.002,0.55,0.016
+random forest,space,both,summer,0.739,0.003,0.356,0.011,0.124,0.001,0.523,0.014
+random forest,space,spring,spring,0.786,0.006,0.396,0.018,0.119,0.001,0.579,0.016
+random forest,space,spring,summer,0.659,0.007,0.29,0.016,0.134,0.001,0.418,0.017
+random forest,space,summer,spring,0.684,0.006,0.278,0.011,0.134,0.001,0.419,0.012
+random forest,space,summer,summer,0.751,0.008,0.366,0.008,0.123,0.001,0.515,0.014
+random forest,"space, no shared fire",both,spring,0.763,0.008,0.369,0.02,0.122,0.002,0.543,0.018
+random forest,"space, no shared fire",both,summer,0.727,0.004,0.344,0.01,0.126,0.001,0.51,0.015
+random forest,"space, no shared fire",spring,spring,0.781,0.007,0.386,0.019,0.12,0.002,0.569,0.016
+random forest,"space, no shared fire",spring,summer,0.657,0.006,0.286,0.015,0.135,0.001,0.415,0.015
+random forest,"space, no shared fire",summer,spring,0.682,0.009,0.278,0.014,0.134,0.002,0.418,0.021
+random forest,"space, no shared fire",summer,summer,0.737,0.009,0.353,0.01,0.125,0.001,0.499,0.014

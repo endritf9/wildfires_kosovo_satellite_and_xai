@@ -1,0 +1,349 @@
+{
+ "filter_steps": {
+  "modis": {
+   "read": 5820,
+   "inside Kosovo": 5280,
+   "vegetation fire type": 5230,
+   "not low confidence": 5048,
+   "after removing constant heat sources": 4822
+  },
+  "viirs": {
+   "read": 15131,
+   "inside Kosovo": 14400,
+   "vegetation fire type": 13918,
+   "not low confidence": 12792,
+   "after removing constant heat sources": 12526
+  }
+ },
+ "trend": {
+  "effis_portal_fires": {
+   "n_years": 20,
+   "tau": 0.589,
+   "p": 0.0003,
+   "sen_slope_per_year": 3.276
+  },
+  "effis_portal_ha": {
+   "n_years": 20,
+   "tau": 0.421,
+   "p": 0.01,
+   "sen_slope_per_year": 322.292
+  },
+  "modis_detections": {
+   "n_years": 23,
+   "tau": 0.217,
+   "p": 0.1538,
+   "sen_slope_per_year": 3.2
+  },
+  "modis_fire_days": {
+   "n_years": 23,
+   "tau": 0.134,
+   "p": 0.3826,
+   "sen_slope_per_year": 0.462
+  },
+  "modis_fires": {
+   "n_years": 23,
+   "tau": 0.142,
+   "p": 0.3551,
+   "sen_slope_per_year": 1.1
+  },
+  "viirs_detections": {
+   "n_years": 14,
+   "tau": 0.077,
+   "p": 0.7426,
+   "sen_slope_per_year": 17.0
+  },
+  "viirs_fire_days": {
+   "n_years": 14,
+   "tau": 0.077,
+   "p": 0.7426,
+   "sen_slope_per_year": 0.556
+  },
+  "viirs_fires": {
+   "n_years": 14,
+   "tau": 0.088,
+   "p": 0.7011,
+   "sen_slope_per_year": 3.125
+  },
+  "effis_polygons": {
+   "n_years": 11,
+   "tau": 0.709,
+   "p": 0.0031,
+   "sen_slope_per_year": 18.0
+  },
+  "effis_polygons_30ha": {
+   "n_years": 11,
+   "tau": 0.455,
+   "p": 0.0617,
+   "sen_slope_per_year": 7.333
+  },
+  "effis_polygons_ha": {
+   "n_years": 11,
+   "tau": 0.418,
+   "p": 0.0868,
+   "sen_slope_per_year": 836.2
+  }
+ },
+ "effis_against_unchanged_sensor": {
+  "modis": {
+   "years": [
+    2006,
+    2025
+   ],
+   "factor": 12.02,
+   "ci95": [
+    4.66,
+    29.69
+   ],
+   "p_permutation": 0.0008
+  },
+  "modis, step at 2017": {
+   "years": [
+    2006,
+    2025
+   ],
+   "factor": 14.83,
+   "ci95": [
+    6.16,
+    34.78
+   ],
+   "p_permutation": 0.0001
+  },
+  "modis, step at 2019": {
+   "years": [
+    2006,
+    2025
+   ],
+   "factor": 12.71,
+   "ci95": [
+    5.13,
+    29.81
+   ],
+   "p_permutation": 0.0008
+  },
+  "modis, step at 2021": {
+   "years": [
+    2006,
+    2025
+   ],
+   "factor": 9.0,
+   "ci95": [
+    3.31,
+    23.51
+   ],
+   "p_permutation": 0.0106
+  },
+  "viirs": {
+   "years": [
+    2012,
+    2025
+   ],
+   "factor": 5.64,
+   "ci95": [
+    1.87,
+    21.22
+   ],
+   "p_permutation": 0.0077
+  },
+  "viirs, step at 2017": {
+   "years": [
+    2012,
+    2025
+   ],
+   "factor": 7.25,
+   "ci95": [
+    2.33,
+    28.09
+   ],
+   "p_permutation": 0.0025
+  },
+  "viirs, step at 2019": {
+   "years": [
+    2012,
+    2025
+   ],
+   "factor": 6.27,
+   "ci95": [
+    2.45,
+    18.69
+   ],
+   "p_permutation": 0.0029
+  },
+  "viirs, step at 2021": {
+   "years": [
+    2012,
+    2025
+   ],
+   "factor": 4.05,
+   "ci95": [
+    1.42,
+    12.65
+   ],
+   "p_permutation": 0.0619
+  }
+ },
+ "spring_shift": {
+  "modis": {
+   "share_before": 0.191,
+   "share_after": 0.394,
+   "difference": 0.203,
+   "ci95": [
+    0.037,
+    0.37
+   ],
+   "years_before": 13,
+   "years_after": 10
+  },
+  "viirs": {
+   "share_before": 0.16,
+   "share_after": 0.376,
+   "difference": 0.216,
+   "ci95": [
+    0.076,
+    0.357
+   ],
+   "years_before": 4,
+   "years_after": 10
+  },
+  "effis_30ha": {
+   "note": "too few years"
+  }
+ },
+ "spring_robustness": {
+  "modis": {
+   "leave_one_year_out": [
+    0.131,
+    0.243
+   ],
+   "lowest_without_year": 2019,
+   "median_yearly_share": [
+    0.164,
+    0.341
+   ],
+   "trend_of_share": {
+    "n_years": 23,
+    "tau": 0.075,
+    "p": 0.6345,
+    "sen_slope_per_year": 0.004
+   },
+   "spring_fires_per_year": [
+    21.0,
+    39.4
+   ],
+   "trend_spring_fires": {
+    "n_years": 23,
+    "tau": 0.142,
+    "p": 0.3548,
+    "sen_slope_per_year": 0.529
+   },
+   "summer_fires_per_year": [
+    82.8,
+    56.3
+   ],
+   "trend_summer_fires": {
+    "n_years": 23,
+    "tau": 0.051,
+    "p": 0.7511,
+    "sen_slope_per_year": 0.4
+   }
+  },
+  "viirs": {
+   "leave_one_year_out": [
+    0.168,
+    0.259
+   ],
+   "lowest_without_year": 2019,
+   "median_yearly_share": [
+    0.146,
+    0.326
+   ],
+   "trend_of_share": {
+    "n_years": 14,
+    "tau": 0.253,
+    "p": 0.2284,
+    "sen_slope_per_year": 0.017
+   },
+   "spring_fires_per_year": [
+    68.0,
+    137.7
+   ],
+   "trend_spring_fires": {
+    "n_years": 14,
+    "tau": 0.165,
+    "p": 0.4434,
+    "sen_slope_per_year": 5.455
+   },
+   "summer_fires_per_year": [
+    342.8,
+    213.3
+   ],
+   "trend_summer_fires": {
+    "n_years": 14,
+    "tau": -0.099,
+    "p": 0.6614,
+    "sen_slope_per_year": -7.5
+   }
+  }
+ },
+ "effis_small_fires": {
+  "2016": {
+   "polygons": 6,
+   "smallest_ha": 34,
+   "median_ha": 69.5,
+   "share_below_30ha": 0.0
+  },
+  "2017": {
+   "polygons": 34,
+   "smallest_ha": 29,
+   "median_ha": 80.0,
+   "share_below_30ha": 0.029
+  },
+  "2018": {
+   "polygons": 12,
+   "smallest_ha": 28,
+   "median_ha": 73.5,
+   "share_below_30ha": 0.083
+  },
+  "2019": {
+   "polygons": 89,
+   "smallest_ha": 21,
+   "median_ha": 57.0,
+   "share_below_30ha": 0.191
+  },
+  "2020": {
+   "polygons": 71,
+   "smallest_ha": 18,
+   "median_ha": 62.0,
+   "share_below_30ha": 0.183
+  },
+  "2021": {
+   "polygons": 92,
+   "smallest_ha": 1,
+   "median_ha": 23.0,
+   "share_below_30ha": 0.598
+  },
+  "2022": {
+   "polygons": 102,
+   "smallest_ha": 2,
+   "median_ha": 27.0,
+   "share_below_30ha": 0.51
+  },
+  "2023": {
+   "polygons": 57,
+   "smallest_ha": 1,
+   "median_ha": 15.0,
+   "share_below_30ha": 0.649
+  },
+  "2024": {
+   "polygons": 295,
+   "smallest_ha": 1,
+   "median_ha": 18.0,
+   "share_below_30ha": 0.647
+  },
+  "2025": {
+   "polygons": 310,
+   "smallest_ha": 0,
+   "median_ha": 19.0,
+   "share_below_30ha": 0.603
+  }
+ }
+}

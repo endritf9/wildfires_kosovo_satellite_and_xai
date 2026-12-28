@@ -1,0 +1,9 @@
+version,season,auc_ffmc,auc_dmc,auc_dc,auc_isi,auc_fwi
+continuous since 2001 (main analysis),spring,0.878,0.699,0.561,0.886,0.833
+continuous since 2001 (main analysis),summer,0.87,0.847,0.868,0.868,0.89
+new start on 1 January of every year,spring,0.878,0.699,0.572,0.886,0.828
+new start on 1 January of every year,summer,0.87,0.847,0.866,0.868,0.89
+new start on 1 February of every year,spring,0.877,0.703,0.572,0.885,0.831
+new start on 1 February of every year,summer,0.87,0.847,0.866,0.868,0.89
+new start on 1 March of every year,spring,0.877,0.702,0.539,0.885,0.83
+new start on 1 March of every year,summer,0.87,0.847,0.867,0.868,0.89
