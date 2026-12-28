@@ -70,4 +70,4 @@ With the library versions of `requirements.txt` the results are the same in ever
 
 ## Licence and use of AI
 
-The code has the MIT licence (`LICENSE`). The original data keep the terms of their providers (`data/sources.csv`). The code was written with the assistance of a generative AI tool (Claude, Anthropic), as declared in the paper.
+The code has the MIT licence (`LICENSE`). The original data keep the terms of their providers (`data/sources.csv`). Claude used to assist with the writing only, as mentioned in the AI Declaration. 
